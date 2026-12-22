@@ -1,0 +1,410 @@
+# Falas do jogo: id<TAB>texto. Ver monta.py
+48:8018	[0]Aqui é Solid Snake. Responda, por favor...
+48:854C	[2]Eu sou Holly... Holly White.{p}Sou jornalista e estou infiltrada em Zanzibar Land há um mês.{p}Conheço bem este lugar... Acho que posso ajudar você.{p}Minha frequência é 140.15. Me chame, está bem? Até mais.
+48:85D3	[2]O Edifício Zanzibar tem 2 andares no subsolo e 4 acima do solo.{p}No 1º andar ficam a central de comando, o hangar e a fábrica.{p}No 2º há um convés, no 3º a área de pesquisa e no 4º o alojamento dos soldados.{p}No B1 ficam armas e munição, no B2 o canal de água... Até mais.
+48:865D	[2]O Edifício Zanzibar tem dois elevadores.{p}O do leste para nos andares 4F, 3F, 2F e 1F. O do oeste, em 2F, B1 e B2.{p}Diferente de Outer Heaven, aqui é preciso chamar o elevador.{p}Entendeu? Até mais.
+48:86E7	[2]Há banheiro no 4F. Lá é onde os soldados vivem.{p}Por isso há sauna, refeitório, vestiário e dormitórios. Até mais.
+48:8738	[2]Os dutos de lixo de cada andar levam ao depósito de lixo, no B2.{p}Servem como rota de fuga, mas cuidado com o triturador... Até mais.
+48:8780	[2]Há muitas crianças em Zanzibar Land. São órfãs de guerra do mundo todo...{p}São inocentes, não fazem mal a ninguém... Até mais.
+48:87CC	[2]Não é um bom momento! Depois, desculpe.
+48:87EA	[2]Todas as portas daqui são controladas por computador.{p}Sem o cartão IC certo, elas não abrem... Até mais.
+48:8825	[2]Na sala de comando há um mapa que mostra a fortaleza inteira.{p}Olhe com atenção... Até mais.
+48:8859	[2]Snake! Descobriram quem eu sou e me capturaram!! Socorro!{p}...Justo quando eu tinha contato com o Dr. Marv...
+48:889E	[0]Onde você está?! Que lugar é?
+48:88AF	[2]...Não sei. Me vendaram. Acho que é em algum lugar da Torre... Já sei!
+48:88E1	[2]Snake! Um som... ouço sons. À minha esquerda, o som de um elevador.{p}E à direita, um som parecido com uma bomba. Na frente e atrás, ouço água correndo.
+48:8944	[0]Água na frente e atrás... bomba à direita... elevador à esquerda?{p}Já tenho um mapa de sons.
+48:897A	[2]Snake! Parece que não notaram meu rádio. Mas venha logo! Estou esperando.
+48:89AD	[2]A Torre tem 600 metros, com os andares B1, 1F, 10F, 20F, 30F e 40F (R).{p}No 20F há uma varanda voltada para o norte... Até mais.
+48:89FD	[2]A Torre é uma base militar feita para vigiar toda a Zanzibar Land... Até mais.
+48:8A36	[2]Há três elevadores. O do norte para em B1, 1F e 10F.{p}O central, em 1F e 20F. O do sul, em 1F e 30F... Até mais.
+48:8A90	[2]Do 10F ao 20F deve haver uma escada em espiral. Cansa um pouco, mas é um bom exercício... Até mais.
+48:8AC3	[2]Na Floresta dos Perdidos, nem a bússola funciona... Até mais.
+48:8AE0	[2]Há um detector de minas no 3F... Até mais.
+48:8AFA	[2]Snake, lembra da varanda na Torre, usada para treino de salto de paraquedas?{p}De lá, com uma asa-delta, dá para saltar a fenda.{p}A asa-delta deve estar no 1F do Edifício Zanzibar, a leste.{p}Vi numa festa de gratidão... Até mais.
+48:8B80	[20]Sou eu. Um fã seu. Daí só dá para saltar quando o vento sopra do norte.{p}Normalmente ele sopra do sul, mas muda por um instante.{p}Não perca esse momento... Boa sorte.
+48:8BE7	[2]Nem eu sei como é dentro da prisão. Desculpe... Até mais.
+48:8C0F	[2]O Edifício Zanzibar e a Torre usam a mesma fonte de água.{p}Não quer dizer que os dois se ligam por um canal?... Até mais.
+48:8C55	[2]Não está nas plantas,{p}mas as crianças dizem que o Edifício Zanzibar e a Torre se ligam pelo subsolo... Até mais.
+48:8C9E	[2]Há muitas crianças em Zanzibar Land, não é?{p}Por isso há muitos esconderijos pequenos, onde elas entram e saem... Até mais.
+48:8CED	[2]Parece que trouxeram areia cantante lá de Okinawa, no Japão.{p}Quando se pisa, ela faz "nhec, nhec", e o inimigo nota. Cuidado... Até mais.
+48:8D37	[2]Ouvi dizer que o míssil antiaéreo para o Hind D está no arsenal a nordeste do pântano.{p}...Até mais.
+48:8D71	[2]A porta para o terraço foi lacrada para evitar invasores.{p}Mas foi um remendo: com explosivo plástico, deve ser fácil destruí-la... Até mais.
+48:8DC3	[2]Granadas? Ouvi dizer que há no 10º andar da Torre, no sul... Até mais.
+48:8DEE	[3]A diferença entre herói e covarde não é sentir medo ou não.{p}É ter força de espírito para vencer o medo e fazer o que é preciso... Câmbio.
+48:8E40	[3]São os obstáculos que fortalecem a vontade humana... Câmbio.
+48:8E60	[3]Não desista até o fim e faça o máximo para sobreviver!... Câmbio.
+48:8E8F	[3]Sobrevivência é um problema de limite mental: a vontade de viver é que decide... Câmbio.
+48:8EC9	[3]A solidão se infiltra nas brechas do coração. Essas brechas surgem com o tédio... Câmbio.
+48:8F08	[3]No campo de batalha não há resposta pronta para as decisões. Confie em si... Câmbio.
+48:8F34	[3]Evite jogar 30 minutos depois de comer. O sangue vai para o estômago na digestão e a cabeça fica lenta.{p}É quando a atenção está mais baixa. Então espere 30 minutos para jogar. Câmbio.
+48:8FB2	[3]Ao repor líquidos, é melhor não beber mais que 100 cc de uma vez.{p}Para absorver a água, o corpo gasta energia com a diferença de temperatura.{p}Precisa aquecer a água até a temperatura do corpo. E o sangue afina, e a cabeça trabalha mais devagar.{p}Por isso, jogar tomando suco é perigoso... Câmbio.
+48:9071	[3]Pode engolir saliva, mas nunca cuspa.{p}Pela saliva no chão ou numa folha, o inimigo vê seu cansaço e estima quando você passou.{p}Por isso, cuspir na plataforma de uma estação é perigoso... Câmbio.
+48:90EB	[3]Aja com a certeza de que vai fazer e de que consegue.{p}Imagine o sucesso. Nunca se imagine vendo "GAME OVER" por engano.{p}Anime-se e convença a si mesmo... Câmbio.
+48:916C	[3]Quanto mais suor você derramar, menos sangue vai derramar. E quanto mais lágrimas, menos "GAME OVER"... Câmbio.
+48:91AF	[3]WIS, OHIO... Só o H é minúsculo? Entendi! São números digitais.{p}Snake, você já sabe... Câmbio.
+48:91F9	[3]WIS, OHIO... Leia de cabeça para baixo. Não são letras, são números. É a frequência do Marv.{p}Note só que o h é minúsculo. Nem código era. Você só estava vendo ao contrário.{p}0140.51 M... Câmbio.
+48:927F	[3]É estranho dizer isso ao Snake, mas cobra é uma ótima comida.{p}Se for venenosa, corte a cabeça, tire as vísceras e a pele, asse e coma.{p}Elas têm muitos parasitas, então evite comer malpassada... Câmbio.
+48:9300	[3]Feijões e grãos? Há nas rações C. Olhe o que vem na unidade B2.{p}O cardápio tem feijão com almôndegas ao molho, feijão com salsicha e carne com batatas.{p}É suficiente para atrair o pombo... Câmbio.
+48:9394	[3]Como lidar com ácido sulfúrico concentrado? Algo com soda cáustica neutraliza, mas...{p}Já sei! Você tem chocolate? Com chocolate dá para resolver.{p}O ácido reage com o açúcar do chocolate e vira carbono e uma coisa pegajosa. C12H22O11... um dissacarídeo.{p}Procure um chocolate... Câmbio.
+48:9447	[3]Isso! Chocolate há nas rações C. Olhe a unidade B1.{p}Ela tem chocolate. Com ele dá para reagir com o ácido... Câmbio.
+48:94AF	[3]Queijo... como você deve saber, há na unidade B3 da ração C.{p}É ótimo para atrair ratos.{p}Aliás, conheço um lugar de fondue de queijo muito bom... Vamos lá um dia... Câmbio.
+48:9534	[3]A fumaça do cigarro mostra a direção do vento. Use bem... Câmbio.
+48:9554	[3]Para parar espirros, beba um copo de água em 7 goles e depois prenda o ar por 4 segundos. Funciona mais do que parece.{p}Se não der, tome um remédio para resfriado... Câmbio.
+48:95AF	[3]Snake, esse cara é um monstro. De mãos vazias, você não vence. Use a cabeça! Deve haver algo que sirva de arma.
+48:95E9	[3]Com um isqueiro e uma lata de spray, você tem um lança-chamas improvisado.
+48:960E	[3]A fumaça do cigarro torna os sensores infravermelhos visíveis... Câmbio.
+48:9636	[1]Lute quando for hora de lutar. Derrube quando for hora de derrubar. É a regra básica do campo de batalha e dos jogos de tiro... Câmbio.
+48:9670	[1]A missão é evitar contato, não eliminar o inimigo. Esqueça os filmes de ação que você viu... Câmbio.
+48:96B4	[1]É o código de batidas. Era muito usado no Hanoi Hilton, uma prisão do Vietnã do Norte.{p}Começou na Guerra da Coreia. O manual deve explicar como decifrar... Câmbio.
+48:972C	[1]Pense do ponto de vista do inimigo. Inverta a situação e imagine que é o comandante ou o designer do jogo defendendo a área.{p}Vai ver o que antes não via... Câmbio.
+48:9790	[1]Planeje como se o reabastecimento fosse impossível... Câmbio.
+48:97C2	[1]Use bem o rastejo e entre pelas falhas da cerca... Câmbio.
+48:97F0	[1]Também é importante rastejar e se esconder embaixo de caminhões... Câmbio.
+48:9814	[1]Você pode entrar nos caminhões virados para o norte... Câmbio.
+48:9833	[1]Observe o movimento dos holofotes, escolha o momento e corra de sombra em sombra... Câmbio.
+48:986E	[1]O inimigo descobre você primeiro pela visão. Segundo, pelo som.{p}Em temperatura normal, o som anda uns 340 metros por segundo. Com vento a favor, vai incrivelmente longe.{p}Aja sem fazer barulho. Se fizer, prepare-se logo para lutar... Câmbio.
+48:990F	[1]Cuidado com pisos que fazem barulho. Nem botas silenciosas apagam os passos por completo.{p}Nesses lugares, avance rastejando... Câmbio.
+48:996E	[1]Para reduzir o som dos passos, pouse primeiro o calcanhar e desça devagar até a base do dedão.{p}Assim dá para andar sem ruído... não consegue? Câmbio.
+48:99CD	[1]Entrar pela frente é impossível. Infiltre-se pelo duto de ventilação... Câmbio.
+48:99FA	[1]Um helicóptero de combate voa a uns 250 km por hora, metade de um avião a hélice. Por isso fica muito tempo à vista.{p}O ponto fraco dele é quando faz curva. Prepare-se e derrube antes do próximo ataque!... Câmbio.
+48:9A7B	[1]Não se preocupe com a sombra do helicóptero. Confie na posição real no radar. Ele está bem em cima de você... Câmbio.
+48:9AB8	[1]Sobre mercenários e armas inimigas, pergunte a George Kessler, um informante que já foi mercenário. Não há nada que ele não saiba.{p}Ele já foi nosso consultor militar. É um homem de confiança. A frequência é 140.93.{p}Nós pagamos a informação... só não pergunte sobre restaurantes de carne de baleia... Câmbio.
+48:9B71	[1]No escuro, esqueça a visão. Aguce todos os outros sentidos e sinta a presença do inimigo... Câmbio.
+48:9BB2	[1]Procure o interruptor. Deve estar em algum lugar... Câmbio.
+48:9BD4	[1]Atenção aos passos dele. Descubra onde está pelo som. Há 4 tipos de piso nos cômodos e 4 tipos de passos.{p}Quando atirar, mire no clarão do cano. Ele está por trás da rajada... Câmbio.
+48:9C45	[1]WIS, OHIO... WIS é a sigla do estado de Wisconsin, e OHIO, do estado de Ohio...?{p}Os dois são estados dos EUA. Mas Marv nunca foi aos EUA, não é?{p}O Master Miller talvez saiba... Câmbio.
+48:9CC7	[1]Se tiver problemas, chame McDonnell Miller. Ele era nosso mestre em sobrevivência. Um homem muito útil.{p}Também tem boas ideias. Fale com ele. Vai achar uma solução.{p}A frequência é 140.38... Câmbio.
+48:9D50	[1]Tio, você é o Snake? Eu sou a Carrie. Papai foi pescar.{p}Tudo bem... ele levou o rádio. A frequência é 140.99... Venha brincar um dia. Tchau.
+48:9DB3	[1]Snake! Seus itens estão pegando fogo!! Jogue fora todo o equipamento e as armas! Não há tempo. Jogue com a barra de espaço!
+48:9DF2	[1]Snake! Big Boss já não é mais seu superior. É um louco. Entendeu? Não deixe o sentimento interferir.{p}Fique calmo. Você não pode perder aqui! E nós não podemos fazer mais nada por você.{p}O mundo todo depende de você! Boa sorte... Câmbio.
+48:9E8A	[1]As partículas Minovsky estão muito densas. O radar não deve funcionar... Câmbio.
+48:9EB6	[1]Com o detector, os campos minados aparecem no radar. E dá para recolher as minas rastejando... Câmbio.
+48:9EF4	[1]Que tal ter coragem e virar bagagem? Com a sua famosa caixa de papelão.{p}A partir daqui vou mudar de frequência.{p}A próxima está na foto atrás da embalagem do jogo... Câmbio.
+48:9F58	[1]Vou mudar de frequência. Envio a nova em código de batidas. Decifre... Câmbio.
+48:9F8C	[1]O broche que Natasha deu é provavelmente uma liga com memória de forma. Tente mudar a temperatura dele.
+48:9FC3	[4]Por que a FOX HOUND usa nomes de animais como codinome? Achar que animais combinam com a guerra é presunção humana.{p}Não consigo entender... Câmbio.
+48:A024	[4]É um pombo-torcaz treinado como pombo-correio. Há umas 260 espécies no mundo.{p}Mede uns 40 cm e vive da Europa ao sul da Ásia. Provavelmente o Dr. Marv o trouxe.{p}Pombos são sensíveis a ruídos e medrosos. Ao menor sinal, voam. E ainda são gulosos e comilões.{p}Comem grãos... Isso! Com feijão ou batata dá para atraí-lo.{p}Acabei de pedir uma batata grande. Foi mal. Não há lanchonete no campo de batalha, né?... Câmbio.
+48:A13F	[4]Só com sua descrição não sei que ovo é. Deve ser de réptil ou de ave...{p}Ah, e o ovo do oden deve ter o corte branco, mas estar bem temperado... Câmbio.
+48:A1B5	...Câmbio.
+48:A1BD	...Câmbio.
+48:A1C5	...Câmbio.
+48:A1CD	[4]É a coruja florestal de Zanzibar. Como sabe, a coruja é uma ave de rapina noturna, com umas 120 espécies no mundo.{p}A de Zanzibar mede 20 cm e só vive na Ásia Central.{p}Os ovos são brancos, de 2 a 7, e só a fêmea choca. Com melhoria genética, eclodem em poucas horas.{p}É noturna e de hábitos certos: canta depois do pôr do sol. Em Zanzibar Land usam como relógio.{p}Uma vez confundi noite com dia por causa do canto de uma coruja... Câmbio.
+48:A2FD	[4]Deve ser um tipo de jiboia. É noturna e calma. Mas cobras comem muito. Comem de tudo.{p}Devem adorar as rações. Melhor jogar fora logo. Jogue com a barra de espaço.{p}Jogue quando a cobra chegar perto das cascas de ovo... Câmbio.
+48:A38E	[4]Deve ser o hamster de Zanzibar, que dizem ter veneno mortal. Há 1183 espécies de roedores no mundo.{p}O hamster é um roedor da família dos ratos, de 25 a 28 cm, que vive do oeste da Europa à Sibéria e ao Iraque.{p}Essa variante deve ser o hamster que virou rato doméstico. Rato doméstico é desconfiado e não sai do ninho na frente das pessoas.{p}...Come queijo. Isso! Queijo! Com queijo dá para atraí-lo!! Não tem queijo?{p}Que pena. Acabei de pedir uma pizza pelo delivery. Desculpe... Câmbio.
+48:A4B3	[7]Menya zovut Marv. Chto nam delat'? My khotim mira.{p}My isralnya yem svoy dort. Nadyeyus', chto on pridyot.{p}Moi tovarishchi...
+48:A51E	[0]...O que ele disse? Não entendi nada. Que tal perguntar ao Petrovich?
+48:A548	[8]Ah, você entendeu... o significado do código de batidas.
+48:A567	[0]Dr. Marv?
+48:A572	[8]Há quanto tempo, Solid Snake!
+48:A589	[0]Dr. Petrovich? ...Por quê?!
+48:A5A0	[8]Eu e Marv sempre nos víamos em um congresso em Praga. Não falamos a mesma língua, mas somos colegas.{p}Quando Marv e eu fomos aos EUA, o pessoal daqui nos capturou.
+48:A606	[0]E o Dr. Marv?
+48:A612	[8]Há alguns dias ele foi levado para a Torre, um prédio alto a alguns quilômetros ao norte.
+48:A64B	[0]Droga, atrasado de novo! Marv está na Torre...
+48:A668	[8]Snake, você sabe por que me deixam vivo?
+48:A685	[0]...Porque precisam de você. ...Quer dizer?
+48:A6A1	[8]Sim... é o Metal Gear, Snake. Ele existe... aqui.{p}O novo Metal Gear já está pronto. O que você destruiu há 3 anos era só um protótipo...{p}Agora estão fazendo um modelo melhor, várias vezes mais potente, e começando a produzir em série uma versão mais leve.
+48:A752	[0]Então o ataque ao depósito de armas nucleares descartadas foi... o Metal Gear...
+48:A77D	[8]Exato. O Metal Gear é um tanque bípede com ogivas nucleares. Só armado com elas mostra o seu poder.{p}Zanzibar Land é o único no mundo que tem a bomba. E ainda quer ficar com a OILIX, a energia substituta.{p}Snake... com isso já deve ver quem está por trás, não é?
+48:A830	[0]Big... Boss??
+48:A83F	[8]É ele! Ele quer dominar o mundo com o Metal Gear e a OILIX. Não podemos entregar a OILIX a eles!{p}A ciência não existe só para matar. Marv tem vontade forte, mas coração fraco. Depressa!{p}Não sei quanto ele aguenta a tortura.
+48:A8D3	[0]Se usarem drogas, a coisa complica.
+48:A8E8	[8]Marv, como eu, deve ter um pequeno rádio escondido no corpo. Uma agente da STB que viajava conosco nos deu.{p}Sabendo a frequência, dá para falar com um rádio comum.
+48:A94E	[0]E o senhor, Petrovich? O que vai fazer?
+48:A962	[8]A parede entre nós é blindagem Chobham. Não dá para explodir. Deixe-me e salve Marv, Snake.
+48:A9A4	[0]Certo. Depois venho buscá-lo.
+48:A9B5	[8]Snake?
+48:A9BE	[8]Minha filha Ellen é sua fã. Não quer se casar. Que problema.{p}...E um amigo meu, o zoólogo Josef Norden, mora nesta região. Fale com ele na frequência 140.40.{p}Em assuntos de animais ele vai ajudar...
+48:AA4F	[0]Fique tranquilo. Venho buscá-lo a tempo do casamento da sua filha.
+48:AA77	[8]Obrigado. Snake...
+48:AA88	[8]Marv só fala tcheco e eslovaco. E é muito desconfiado. Numa situação dessas, ainda mais.
+48:AAC6	[0]E você, Petrovich?
+48:AAD5	[8]Eu só falo russo e inglês... Já sei! A Natasha fala.
+48:AAFF	[0]Natasha? ...A mulher da STB que escoltava vocês?
+48:AB21	[8]Ela entende a língua dele, e Marv deve confiar nela.
+48:AB43	[0]Ela está bem? Essa mulher?
+48:AB50	[8]Fique tranquilo, Natasha não é uma mulher comum. É uma agente profissional.{p}Quando nos pegaram, só ela conseguiu roubar um uniforme inimigo e fugir.{p}Deve estar escondida em algum lugar de Zanzibar Land, esperando a chance.
+48:ABDA	[0]Ela também tem rádio?
+48:ABE8	[8]Não, tiraram logo que a pegaram... Só sei que ela também usa uniforme inimigo.
+48:AC24	[0]Então não há pistas...
+48:AC32	[8]A pista é que ela é mulher. Mesmo vestida de inimigo... não há mulheres soldado nesta fortaleza.{p}Essa é a pista.
+48:AC80	[8]Natasha é mulher. Que tal esperar onde só mulheres vão? Por exemplo, o banheiro feminino... Câmbio.
+48:ACC0	...Câmbio.
+48:ACC8	[8]Snake, ainda não achou o Marv? Deve estar sendo torturado. Salve-o logo... Câmbio.
+48:AD09	[5]É o Black Color... ficou famoso neste meio há uns 2 anos. O passado dele é desconhecido.{p}É um ninja high-tech, vindo de uma unidade especial da NASA para ambientes fora da Terra.{p}É craque em estrelas voadoras e ataques rápidos.{p}Ele não é um profissional da guerra como nós, é um astronauta de elite.{p}Por isso é pior. Dá para prever um profissional, um amador não.{p}Snake, vamos ver do que você é capaz...{p}Estou torcendo, Cavaleiro Solitário... Câmbio.
+48:AE2F	[5]É o Running Man... ex-velocista das Olimpíadas de Barcelona. Faz os 100 metros em 9,69.{p}Banido do atletismo por doping, entrou no terrorismo europeu.{p}Você jamais o alcança correndo. É como chita e cobra. Só dá para pegá-lo com armadilhas, encurralando-o.{p}Se armar no percurso dele, há chance.{p}...Só antes que o gás se espalhe. O importante é usar a velocidade dele contra ele... Câmbio.
+48:AF2E	[5]É o Hind D... só o nome já assusta homem feito.{p}Hehe... Carga de 11.200 kg, velocidade máxima de 250 km/h, altitude de 4.500 metros.{p}Um monstro dos céus com mísseis, canhão giratório e blindagem de titânio.{p}Se atirar lá de cima, não há o que fazer.{p}Se der de cara com ele, acabou... eu diria, mas o míssil antiaéreo mudou tudo.{p}Com um míssil antiaéreo, você derruba esse pássaro de mau agouro... Câmbio.
+48:B042	[5]É o Red Blaster... um assassino de elite, formado na Universidade Lumumba, na URSS, conhecido como a bomba vermelha.{p}Ele espalha armadilhas, prende o adversário e finaliza com o lança-granadas.{p}Snake, responda granada com granada! Ele também se esconde atrás de algum obstáculo.{p}Com granadas, dá para atacar até ali... Câmbio.
+48:B11B	[5]É o Ultrabox... uma unidade de assassinos de locais fechados, formada por gente da SAS, GSG9 e UDT.{p}Todos são profissionais. Matam sem piscar. Enfrentar todos juntos é ruim.{p}O melhor é pegar um de cada vez... Câmbio.
+48:B1A9	[5]É o Predator... um caçador que veio dos Rangers. É craque em guerrilha na selva.{p}Na selva, parece nem ser humano. No Iêmen do Sul, sozinho, aniquilou 2 companhias. Câmbio.
+48:B233	[5]Night Sight? Snake, você disse Night Sight?! Arrumou um inimigo terrível.{p}Night Sight é o último dos Whispers, a lendária unidade de guerrilha do Vietnã do Norte,{p}que dizem ser melhor na selva que os Boinas Verdes. Usa camuflagem de última geração e é furtivo. Poucos o viram.{p}Nem eu nunca vi! Por isso o chamam de assassino sem forma.{p}Snake, acho que sua sorte acaba por aqui... Câmbio.
+48:B346	[5]Gray Fox... nome real: Frank Jaeger. Ex-FOX HOUND.{p}O último homem com o título de Fox da era Big Boss. Condecorado 5 vezes...
+48:B3A4	[0]Eu sei... o quanto ele é bom. Ninguém o conhece melhor do que eu, seu subordinado.{p}Um caçador frio que nunca perde o alvo. Todos o respeitavam e admiravam...
+48:B416	[5]É mesmo. Snake... e o passado dele? Deve ajudar em algo...{p}Há 10 anos o chamavam de Caçador neste meio. Jaeger quer dizer caçador em alemão.{p}Na época, ele se envolveu com uma mulher do leste.{p}Tentou passá-la por cima da cerca para o oeste, mas falhou.{p}O oeste não teve interesse nela. Parece que ele guarda rancor dos chefões do oeste por isso.
+48:B50F	[0]Qual o nome dela?!
+48:B51C	[5]Era patinadora olímpica. Natasha Markova... uma mulher de arrepiar de tão bonita.
+48:B558	[0]Na, Natasha... Markova!
+48:B56D	[5]Snake! Se você vencer essa raposa, vou espalhar que Solid Snake é o maior mercenário do mundo!{p}...Câmbio.
+48:B5B9	[5]Big Boss...{p}Um soldado lendário, ao lado de William Morgan. Ele já virou mito entre os mercenários.
+48:B5FF	[0]Isso não importa! Quero notícias recentes dele.
+48:B61E	[5]Está bem... mas é só boato, ouça. Ao cair Outer Heaven, há 3 anos, ele ficou gravemente ferido.{p}Perdeu as duas mãos, as duas pernas, o olho e a orelha direitos, mas sobreviveu por pouco.{p}Um déspota do leste se interessou por aquele pedaço de gente. Deve ter gostado do seu talento militar.{p}Apressaram o projeto Snatcher de Petrovich Madnar e o escolheram como cobaia.{p}É uma experiência de organismo cibernético. Ou seja, é homem e não é homem. Difícil acreditar...{p}Se for verdade, Snake, você não tem chance! Nenhuma técnica especial funciona nele.{p}Snake... desista... Não dá para vencê-lo... Câmbio.
+48:B7B6	[6]Menya zovut Natasha.
+48:B7C8	[7]Menya zovut Marv.
+48:B7D9	[6]Marv! Kak vy sebya chuvstvuete?
+48:B7F7	[7]Spasibo, khorosho, moy tovarishch. Natasha, ona segodnya osobenno krasiva?
+48:B82E	[6]Skazhite, pozhaluysta, Marv?
+48:B846	[7]Tauervil, Krebskyur mukova shushnova, Siribash Iketani.
+48:B870	[6]Mne nado, nado zhit' ich.
+48:B883	[7]Ya em ogadalen, shashiada.
+48:B899	[20]Snake! Aí é perigoso! É um campo minado.
+48:B8B2	[0]Quem é você?
+48:B8BA	[20]Um fã. Boa sorte.
+48:B8CF	[20]O Predator devia estar com o cartão 9!
+48:B8E6	[0]Não é o cartão 8? Ele tinha o cartão 8.
+48:B904	[20]Não, ele cuidava dos cartões 8 e 9.{p}Com certeza deixou cair. Procure na área onde ele estava! Vai achar. Boa sorte.
+48:B957	[20]Sou eu... um fã. Snake, cuidado.{p}Nesta sala está o último dos Whispers, a lendária guerrilha: Night Sight.
+48:B9A9	[0]Night Sight...
+48:B9BA	[20]Ele usa camuflagem de última geração e é furtivo.{p}Ainda ataca com uma arma que não faz nenhum som, a Wei Xion Shao Shan.{p}Ninguém nunca viu a cara dele. Entende o que isso significa?...
+48:BA29	[0]É uma honra ter um fã tão gentil.
+48:BA3D	[20]Preste atenção no som, Snake!... Câmbio.
+48:BA59	[9]Snake!
+48:BA62	[9]Snake! Sou eu, Gray Fox.
+48:BA7A	[0]Fox!
+48:BA82	[9]Pelo visto você ignorou o meu aviso. Nossa amizade acaba aqui.{p}Este elevador será o seu caixão.
+48:BAC7	[0]O quê!!
+48:BACF	[9]Está ouvindo? Esse som... Mandei a unidade de assassinos de locais fechados....{p}Dê a eles boas-vindas.
+48:BB0E	[0]É o teto?!
+48:BB19	[9]Snake, fico feliz em me despedir de você... Câmbio.
+48:BB3C	[2]Snake! Uma coisa terrível!!
+48:BB4C	[2]Snake! Uma coisa terrível!!
+48:BB5B	[0]O que foi, Holly?
+48:BB67	[2]Snake. Fiquei preocupada com o Petrovich e pedi à agência para investigar.{p}Depois que o resgataram de Outer Heaven, parece que ele não foi feliz.{p}No oeste não aceitaram suas ideias radicais.{p}Foi afastado dos congressos como um cientista louco e, com o tempo, esquecido.{p}Ele também não gostava desses congressos. Deve ter querido dar o troco.{p}...Foi aí que Zanzibar Land lhe propôs ser um espião duplo.{p}Usar o cargo para passar a Zanzibar Land a ciência mais nova do leste e do oeste...
+48:BCAD	[0]Então o caso do Marv também?
+48:BCC2	[2]Sim, o momento foi perfeito demais. Petrovich deve ter passado os detalhes da viagem de Marv aos EUA.
+48:BD04	[0]Desde o começo Petrovich se aproximou de Marv e viajou com ele para pegar a OILIX.
+48:BD33	[0]Aqui é Snake. Charlie, responda, por favor.
+48:BD52	[17]Aqui é Charlie. Na escuta, Snake...
+48:BD6C	[0]Cartucho recuperado. Vou voltar... Indo depressa ao ponto de resgate!
+48:BD94	[17]Entendido. Indo ao ponto de resgate... E o passageiro?
+48:BDB4	[0]...Só uma. Uma loira linda.
+48:BDCB	[17]Vou esperar ansioso... Câmbio.
+48:BDDF	[0]O que está demorando! O Natal vai acabar!
+48:BDFE	[17]Aqui é Charlie. Estou a 10 km do ponto de resgate.{p}Aguente mais um pouco! Câmbio...
+48:BE3E	[0]Depressa, por favor!!
+48:BE4A	[0]Está atrasado... Charlie!
+48:BE5B	[17]Achei que seria feio atrapalhar os dois.
+50:8227	[18]A água do canal é gelada. Se ficar muito tempo, pega resfriado.
+50:8247	[18]Moço, você é amigo daquela moça loira?
+50:8264	[18]Dizem que este canal se liga ao prédio do outro lado por um jato de água.
+50:828A	[18]O tio de um olho só pediu para dizer a quem vier de roupa verde:{p}"A moça não está aqui."
+50:82C0	[18]Embaixo do canal... há um antigo esgoto subterrâneo.
+50:82E3	[18]"Não vá contra a correnteza", disse o tio de um olho só.{p}"Se se deixar levar, verá o que não via..." Entendeu o que quer dizer?
+50:8331	Entendeu o que é?
+50:833C	Entendeu o que é?
+50:8347	[18]A noroeste daqui há um lugar onde criam animais.
+50:8366	[18]Aqui, à noite, funciona o gerador próprio. Por isso a cerca a laser, que gasta muita energia, desliga.{p}Aí a gente pode brincar lá dentro. Se nos pegam, ficam bravos.
+50:83BC	[18]O tio de um olho só é como nosso pai. Ele não gosta de adultos.
+50:83E7	[18]De noite a coruja pia... fico com medo e não durmo.
+50:8403	[18]Aquela varanda foi feita para saltos de paraquedas.{p}Mas com uma asa-delta daria para ir bem mais longe.
+50:8444	[18]Antes havia uma varanda ao sul daqui, mas taparam o caminho.
+50:846A	[18]Ao sul daqui havia um monte de coisas como abacaxis verdes, mas...
+50:848F	[18]Me dá chocolate! Moço, não tem uma ração B1?{p}A ração B1 tem chocolate.
+50:84CB	Tem chocolate!
+50:84D2	[18]Na prisão há muito rato. Os ratos carregam tudo para o ninho.{p}Por isso põem ácido sulfúrico contra eles.
+50:851B	[18]Aqui é um pântano sem fundo, dizem que é perigoso chegar perto. Mas eu vi mesmo...{p}um caminhão grande passar por cima. Acredita em mim?
+50:856A	[18]Muitos caminhões entram e saem daqui.
+50:8580	[18]O míssil antiaéreo é o Stinger, né?{p}Outro dia levaram um para a fábrica no lado oeste do 1F do Edifício Zanzibar, para pôr num tanque.
+50:85CB	[18]Eu odeio muito gente com arma!!
+50:85E4	[18]Quer saber um segredo?{p}O broche da moça Natasha... muda de formato na sauna ou no freezer.
+50:8620	[18]Ai, me acharam!... Eu estava me escondendo.
+50:863C	[18]O armário da moça Natasha é o de cima à direita. Vi muito quando ela saía da sauna.
+50:866F	[18]Aqui só há um banheiro. Fica no sudeste deste andar... à noite dá medo.
+50:869E	[18]Lá no fundo há muitos soldados de manequim.
+50:86BA	[18]Os adultos daqui ficam de pé quando toca o hino. É a regra.
+50:86E6	[18]Se pegar resfriado, é só ir à enfermaria pegar remédio.
+50:8706	[18]Conhece um binóculo que enxerga até de noite?
+50:871F	[0]Hum? Há um papel amarrado na pata do pombo.{p}HELP! WIS, 0hI0 KIO MARV...{p}Só o h é minúsculo? É um recado do Dr. Marv? O que quer dizer?
+50:87AC	[7]Hehe... FOX HOUND idiota!{j}[7]O Dr. Marv não está aqui! Se pensam me enganar com um transmissor barato, a FOX HOUND está muito ultrapassada.
+50:8807	[11]Eu sou Black Color, da unidade especial da NASA para ambientes fora da Terra.{p}A melhor tropa de guerrilha high-tech do mundo! Mostre a força da tal FOX HOUND!{p}Venha! FOX HOUNDER!
+50:887B	[11]...Snake.{j}{v3}[0]Quem é? Como sabe meu nome?{j}[11]S-sou eu... Schneider. Kyle Schneider. Lembra?{j}[0]Schneider? ...O da resistência de Outer Heaven?{p}Mas naquela época... pensei que tinham matado você.{j}[11]Snake, você ainda é ingênuo.{p}Quase me mataram, mas não foram eles. Foram vocês e o seu país.{j}{v3}[0]Schneider? Não entendo.{j}[11]Snake, depois que você destruiu o Metal Gear,{p}a OTAN fez um bombardeio em massa a Outer Heaven.{p}Nós da resistência, as mulheres e as crianças... todos abandonados.{p}Elas fugiam no fogo... e morreram à míngua.{j}{v3}[0]Não pode ser...{j}[11]As crianças de Outer Heaven eram órfãs de guerra e refugiados do mundo todo.{p}Para eles, essas crianças eram um assunto em que não queriam tocar...{j}{v3}[0]...Não pode ser.{j}[11]Vocês são iguais. Um dia serão esquecidos... Mas aquele homem...{j}{v3}[0]Aquele... homem?{j}[11]Quem nos salvou enquanto fugíamos foi... ele.{p}Ele perdoou o que fizemos e nos deu nova terra e família...{j}[0]Aquele homem... será?{j}[11]Snake, logo você vai entender a grandeza dele...{j}[11]Snake... tenho uma dívida com você, mas não rancor. Vou dizer onde está o doutor.{p}Não vai contra a vontade dele... Procure o guarda da cela onde o doutor está.{p}Siga o homem... e chegará à cela.{p}Ele usa uma boina verde. Deve estar no 1F. Ouça: boina verde.{p}Siga o homem da boina verde!
+50:8BDA	[13]Faz tempo que não vem visita. Chegou na hora certa.{p}Eu já ia dar uma corridinha.{p}Sou o Running Man, o mercenário mais veloz do mundo. Vai conseguir me acompanhar?{j}{v2}[13]Olhe só!!
+50:8C4E	[13]...Ha, ha... E aí? Rápido, não? Vamos ao que interessa!
+50:8C79	[13]Está ouvindo... esse som? É gás nervoso. Se me derrubar antes que o gás pegue, você vive.{p}É corrida contra o tempo... Lá vou eu!
+50:8CBF	[13]Usar a minha velocidade contra mim? Como se chama?{j}{v3}[0]Snake... Solid Snake.{j}[13]...Snake? A chita perdeu para a cobra... Por quê?{j}[0]...Você teve pressa de morrer.
+50:8D27	[0]I-isso é... uma armadilha?{j}[14]Exato. A armadilha para pegar raposa viva. FOX HOUNDER!
+50:8D64	[14]Sou o Red Blaster. Agora não pode se mexer. Vou cozinhar você devagar com minhas granadas.
+50:8D95	[16]Estava esperando, Snake! Sou o Predator. Em emboscada na selva, ninguém me supera.{p}Vou ver se você é uma cobra de verdade.
+50:8DE4	[15]Somos o Ultrabox, unidade de assassinos de locais fechados.{p}Time secreto a serviço do presidente.{p}Sintam-se honrados de ser cozinhados por nós.
+50:8E35	[8]Ah! Snake... Tarde demais... ele acaba de morrer.{p}O coração não aguentou.
+50:8E6D	[0]Hum? Há um hematoma no pescoço?{j}[8]Não se preocupe, Snake. Mesmo que Marv morra, o projeto da OILIX está a salvo.{p}Marv era cuidadoso e deixou o projeto guardado para o caso de algo acontecer.{p}Ele é famoso por adorar videogames. Todo mês mandava vir do oeste por conta própria.{p}Há alguns dias ele escondeu um microfilme na placa de um cartucho de jogo.{p}Parece ser um cartucho MSX de uma produtora japonesa, a Konami.{j}{v2}[0]MSX? O hardware de computador pessoal com mais unidades no mundo?{j}[8]Parece que guardou o cartucho num armário ali.{j}{v2}[0]E a chave?{j}[8]Não tem... Ele não abriu a boca. Não, não ouvi nada!
+50:8FC4	[8]Creio que é isso, Snake.{j}[8]Eu apostei tudo no mundo de vocês. Por isso deixei minha terra.{p}Mas vocês me insultaram e criticaram tudo!{p}Eu... queria terminar o Metal Gear!{p}Tudo da minha robótica nele.{p}Mas seus políticos só se interessavam por SDI, NEDW e bomba cerebral!{p}Eu passava informações científicas entre leste e oeste...{p}e continuei melhorando o Metal Gear, com o apoio de Zanzibar Land.{j}{v2}[0]Petrovich. Foi você que... o Dr. Marv?{j}{v2}[8]Sim. Ele não queria de jeito nenhum entregar o projeto da OILIX!{p}Natasha morreu na ponte... porque liguei para Fox do esgoto.{j}{v2}[0]Aquela vez no banheiro!{j}[8]Snake. Dê-me a chave do armário do Marv que você pegou com Marv, ou melhor, com Natasha!!
+50:9182	[8]S-Snake...{j}{v3}[8]Snake... ele não vai deixar você escapar.{p}Ele vai usar aquilo... o Metal Gear.{p}É um presente para... minha filha Ellen.{p}Vou ensinar... como destruir aquilo.{j}[0]Como destruir o novo Metal Gear?{j}[8]Não consegui passar do muro entre leste e oeste no meu coração...{p}Mas minha filha é diferente. Por Ellen, que deixei no leste... Snake.{j}{v2}[0]Como destruir o Metal Gear?{j}{v3}[8]Granadas nas pernas, onde a blindagem é fina...{p}Não há outro jeito. Nas pernas... granadas.
+50:92AE	[20]Por aqui, Snake!
+50:92BB	[0]Big Boss... você estava vivo?{j}[10]Snake... Bem-vindo a Zanzibar Land... Voltou mesmo. Voltou para mim.
+50:92FF	[0]Vim tirar o pesadelo que me persegue há 3 anos.{j}[10]Pesadelo? Não se tira, Snake. Quem provou o prazer e a tensão do combate fica... no campo de batalha a vida toda.{j}[10]O instinto de combate, uma vez desperto, nunca mais dorme. Você quer tensão cada vez mais forte.{p}Essa sensação sem remédio... um mercenário como você entende bem.{p}O único que satisfaz o desejo de vocês não é poder, nem dinheiro, nem sexo. É só uma coisa: a WAR (guerra)!{p}Eu dou a vocês esse lugar, a razão de viver.{j}{v2}[0]Bancando o hipócrita, Big Boss?{j}[10]Você viu as crianças, não? Vítimas de guerra do mundo todo. São os futuros soldados da próxima.{p}Provocar guerra, apoiar, gerar vítimas... socorrer, treinar... e devolvê-las ao campo.{p}Um sistema muito racional. Os conflitos deste mundo nunca acabam. É o nosso objetivo... e razão de viver.{j}{v2}[0]Nunca falta trabalho... é o que quer dizer?!{j}[10]Eu e você só temos valor no campo de batalha. Em nosso país somos bonecos desajeitados.{p}Quem vem nos agradar é, no máximo, um jornalista de revista barata.{p}Eu e você só podemos ficar aqui até morrer à míngua no campo de batalha.{j}{v2}[0]Minha luta é uma só: ficar livre de você, acabar com o pesadelo... Big Boss, vou derrotar você!{j}[10]Quem vencer, nossa luta não acaba. O perdedor se livra do campo; o vencedor fica.{p}E quem sobrevive vive como soldado até morrer.{j}{v3}[0]Há exceções. Eu... amo a vida.{j}[10]Snake, entendi. Vou livrar você do sofrimento. Pelos velhos tempos de chefe... vou aliviá-lo.{j}{v2}[0]Não vou mais precisar de você!{j}[10]Oh? ...Com esse corpo, sem armas... contra mim? Acha que tem chance?!{j}[0]Nunca desista até o fim. Imagine o sucesso em qualquer apuro. ...São palavras suas.{j}{v2}[10]Até eu erro às vezes.{p}Snake! ...Desta vez é a última luta. Só uma... Venha!!
+50:9770	[10]Snake!!
+50:977A	[10]Ainda não... ainda não...
+50:978A	[10]Snake... ainda não...
+50:979A	[9]Snake! Não há como destruir este Metal Gear. É fantasia daquele velho cientista!{j}{v2}[0]Fox? ...Onde você está?{j}[9]Já vai me ver, Snake. Passe pela porta da frente e venha!
+50:9802	[9]Snake! Eu... e este Metal Gear não somos mais os mesmos.{p}Vou mostrar o que é medo e derrota de verdade!
+50:9844	[0]Que lugar é este?{j}[9]Não é o ringue perfeito para acertar as contas?
+50:9866	[9]Snake. Há quanto tempo... Neste campo minado... de mãos nuas, que tal?{j}{v3}[0]Jogo de galinha?{j}[9]O maior rival da FOX HOUND. Eu esperava há muito lutar com você!{j}[0]Fox! Vou consertar na pancada esse seu caráter podre!{j}{v2}[9]Snake! Sinta o peso do título de Fox!
+50:990C	[9]Snake... Parece que chegou a hora de passar o título de Fox.{j}{v3}[0]Fox... por quê?{j}[9]Eu... não sou como você, estou numa situação complicada.{p}Para você, Big Boss foi só um chefe. Mas ele me salvou a vida 2 vezes, muito antes de eu entrar na unidade.{p}Eu era um nisei no Vietnã... Os filhos de brancos eram perseguidos depois da guerra e forçados a trabalhar.{p}Ele me tirou daquele inferno. Como as crianças daqui...{p}A 2ª vez foi em Moçambique. Me salvou quando eu era torturado como mercenário. Já me tinham arrancado orelhas e nariz... era terrível.{j}{v2}[0]É para pagar a dívida?!{j}[9]Não é isso. Odeio a guerra, como as crianças daqui. Mas preciso dela.{p}Guerreiros como nós não vivem na sociedade comum. Precisamos do campo de batalha.{p}Boss nos dá um lugar para lutar. Não se engana o instinto de luta com que se nasce.{p}Nasci num campo de batalha... e morro num. Snake... só podemos lutar... Só lutar. Fazer alguém, ainda mais uma mulher, feliz... não dá.{j}{v3}[0]Fala dela?{j}[9]Para mim combina morrer em ação.{j}[0]Fox, fique tranquilo. Nunca serei como você.{j}{v3}[9]Essas palavras... levo de lembrança ao outro mundo. Vá bem, Snake. Não decepcione os fãs.{j}{v2}[0]Fãs? ...Então era Fox no rádio!{j}[9]O preço do meu capricho... Vou na frente, Snake.{j}[0]Você não vai só, Frank. Natasha espera do outro lado.{j}{v3}[9]...Natasha...{j}{v3}[9]...Obrigado... Snake.
+50:9C93	[9]Snake! Vou levar o cartucho. Morra queimado!
+50:9CB9	[0]Droga!! Acabaram as balas!
+50:9CCF	[2]Snake?!
+50:9CD9	[2]É um helicóptero!... Estamos salvos!
+50:9CEB	[0]Vamos chegar a tempo do Natal?
+50:9CFD	[2]Ainda dá tempo para o jantar, Snake.
+50:9D17	[0]Vamos... Cristo não vai fugir.
+50:9D2C	[1]Bom trabalho, Snake... Que tal? Não quer voltar à unidade mais uma vez?
+50:9D57	[0]...O pesadelo acabou. Estou livre.
+50:9D6C	[1]É... que pena. A propósito, aquele cartucho... é mesmo do Dr. Marv??
+50:9DA5	[2]Que tal abrir o cartucho?
+50:9DB5	[0]Não precisa. É mesmo o cartucho do Dr. Marv. Ponha direto no MSX e veja.
+50:9DF8	[1]Entendi... Certo!
+50:9E04	[2]...Como? ...Não muda nada.
+50:9E19	[1]I-isto é... Então Snake tinha razão! É sem dúvida o cartucho do Dr. Marv.
+50:9E54	[2]Do que está falando? Não vejo nada.
+50:9E6C	[0]Olhe bem... há a assinatura do Dr. Marv... aqui, o nome completo, Kio Marv.
+50:9EA6	[2]Ah, é mesmo... está de cabeça para baixo.
+50:9EBC	[1]Assim o mundo está salvo...
+50:9ECE	[0]A última performance do Dr. Marv.
+50:9EE4	[2]Ele amava jogos de coração... com certeza.
+50:9F00	[1]O Dr. Marv morreu envolvido em um jogo político idiota.
+50:9F21	[2]Mas... o jogo que ele deixou salvou todos. Não é, Snake?
+50:9F46	[2]Snake? ...Aonde você foi? Ei, o Snake sumiu!
+50:9F68	[1]...Snake? ...Escapou?
+50:9F7D	[2]Snake! Snake! ...Você tinha prometido jantar comigo. Que maldade...
+50:9FA9	[0]A ponte!!
+50:9FB2	[6]Só dá para atravessar um por vez.
+50:9FC2	[8]Eu vou primeiro. A vida que me resta é curta; o que me acontecer não vai fazer falta a ninguém.
+50:9FEA	[8]Tudo bem! Podem vir.
+50:9FFC	[6]Agora eu... Vou na frente, Snake.
+50:A017	[6]Parece seguro. Snake, venha depressa!
+50:A036	[0]Natasha!!
+50:A041	[0]...Na, Natasha.
+50:A04E	[6]...Ah, eu...
+50:A059	[6]Parece que eu só sabia andar no gelo.{p}Eu só deslizava... nunca andei firme, com os dois pés, no chão...
+50:A0B3	[0]O gelo entre leste e oeste está derretendo. Natasha? Agora é hora de pisar firme no chão... e viver sua vida.{p}Natasha? Ainda não, ainda não...
+50:A111	[6]Já chega... Vi muitas mortes. Sei como estou...{p}Que pena. Logo quando reencontrei alguém bom.
+50:A165	[0]Queria ver você patinar mais uma vez.
+50:A17C	[6]Ob-obrigada... Este é o cartão 6, que abre portas. E o broche, como usar...
+50:A1B0	[0]Como usar?
+50:A1BA	[6]...Ah, não aguento.
+50:A1C6	[6]...Frank...
+50:A1D3	[8]Snake!!
+50:A1DD	[0]...Metal... Gear?
+50:A1EC	[9]Snake!! Sou eu... Gray Fox!
+50:A20A	[0]Gray... Fox...
+50:A21B	[9]Você não vai atravessar esta ponte!! Vou levar Petrovich.{p}E aí, Snake? Pelos velhos tempos, posso deixar passar. Saia já daqui! Ouça... volte agora para o seu país!{p}Entendeu... Hahaha...
+50:A295	[0]Fox! Não vou desistir!
+50:A2AB	[8]Ei! Snake... Não aguento mais! Deixe-me descansar um pouco.
+50:A2CD	[6]Snake...?
+50:A2D9	[0]Certo... Vamos descansar um pouco.
+50:A2F0	[8]Eu... vou ali fazer uma necessidade.
+50:A307	[6]...Estranho.
+50:A313	[0]Não tem jeito, Petrovich pode não parecer, mas é idoso.
+50:A32F	[6]Não é isso. Nós... um gênio mundial, uma ex-atleta olímpica e um ex-membro de força especial, num esgoto como este...
+50:A37B	[0]...É o destino.
+50:A386	[6]Destino? É, talvez seja... Quando eu era criança,{p}contavam muito sobre a minha mãe... a revolta de Varsóvia, na Polônia, na 2ª Guerra. Ela correu dias pelo esgoto para fugir dos nazistas.{p}Coberta de lama... toda preta... nem dava para reconhecer o rosto. Tal mãe, tal filha... A guerra persegue nós duas, com certeza.
+50:A45F	[0]...Natasha. Por que largou a patinação e entrou na STB? Atletas olímpicos do leste não têm bons privilégios?
+50:A4A8	[6]...Nem tanto. Como dizer... é que o gelo... senti o gelo frio demais.
+50:A4D6	[0]Gelo...?
+50:A4DF	[6]Snake, você tem esposa?
+50:A4F1	[0]...Não, não tenho família. E você?
+50:A506	[6]Estou só... Não sou a favor de ficar solteira. Talvez não tive chance.
+50:A530	[0]E namorado?
+50:A539	[6]...Só uma vez pensei em casar. Quando eu ainda corria no gelo.{p}Foi um amor tão forte que ainda dói... um homem do oeste, Frank Hunter. Bonito, cavalheiro... culto. Mas sempre com medo de algo.{p}Eu queria largar família, patinação, tudo, e segui-lo aonde fosse.
+50:A5EF	[0]Desertar?
+50:A5F8	[6]Sim... mas não deu. O oeste recusou me receber na última hora. Não sei bem, por motivos políticos...
+50:A63F	[0]Não havia um grupo de acolhida pronto. Acontece muito.
+50:A666	[6]Desde então eu e minha família tivemos uma vida dura... Nos tiraram o direito de competir, viramos refuseniks... Só restava a STB.{p}Mas não me arrependo. Antes só conhecia o gelo; agora sei muitas coisas... Já matei gente.
+50:A6FB	[0]E ele... desde então?
+50:A70C	[6]Nunca mais o vi. O muro de Berlim dentro de nós continuou de pé.
+50:A73A	[8]Ei!! Desculpem a demora.
+50:A746	[0]...Que banheiro demorado.
+50:A753	[6]...Vamos, Snake.
+50:A765	[8]Oh! Natasha, Snake!
+50:A77B	[6]Que bom que está bem...
+50:A787	[0]...Emagreceu um pouco, Petrovich.
+50:A79F	[8]Você não muda, Snake.
+50:A7B0	[6]Snake, vamos depressa! Até o Dr. Marv.
+50:A7CE	[8]O quê, o Marv está bem?{p}Eu também tentei fugir daqui, mas este elevador não abre por dentro.
+50:A810	[0]Natasha, vamos os três em fila!
+50:A82B	[8]Espere! Snake, tenho algo para você.
+50:A847	[8]Peguei do guarda... o cartão 5.
+50:A861	[6]Vou atrás de você, Snake.
+50:A878	[0]Natasha?
+50:A881	[6]...Sim, sou eu, Natasha Markova, da STB.
+50:A8A5	[6]Solid Snake, não é? Buscamos a mesma coisa. Vamos nos unir para salvar o Dr. Marv.
+50:A8DD	[0]...Já nos vimos em algum lugar?
+50:A8F0	[6]Isso? Não é a cantada típica dos homens do oeste?
+50:A913	[0]É isso!... Lembrei. Natasha Markova, a fada do gelo... medalha de ouro nas Olimpíadas de Calgary.
+50:A955	[6]...Engano seu.
+50:A962	[0]Impossível. Tenho certeza...
+50:A975	[6]Deixe isso. E o Dr. Marv?
+50:A989	[0]Fiz contato pelo rádio... mas não nos entendemos.
+50:A9A8	[6]Ele está bem... que bom. Ainda bem que fizemos a cirurgia do rádio. Snake, me empreste o rádio...
+50:A9E8	[0]A frequência é 140.51.
+50:A9F9	[6]Snake, Marv está bem por enquanto. Há uma grande fenda ao norte da Torre... e ele estaria na prisão além dela.{p}O Dr. Marv estava preocupado com o Dr. Petrovich.
+50:AA62	[0]Petrovich está bem. Não se preocupe. Primeiro salvamos Marv. Certo?
+50:AA8D	[6]Há um atalho até a fenda. Embaixo há um antigo esgoto. Dá para descer naquele elevador... vamos.
+50:AACF	[0]Uau! Um elevador... num lugar destes.
+50:AAE9	[2]...Desculpe. Estou... b-bem.
+50:AB02	[0]Holly!?
+50:AB0B	[2]Surpreso?
+50:AB14	[0]Ufa... escapei por pouco. E então? ...Veio até aqui?
+50:AB3A	[2]Prometi, lembra? Vivos, a gente pode se ver sempre.
+50:AB56	[0]...É mesmo.
+50:AB5F	[2]Ah... este uniforme aperta no peito... que alívio.
+50:AB83	[2]Esta é a arma que tirei do inimigo. Use...
+50:AB9D	[0]Realmente... é uma arma difícil para mulher. Valeu.
+50:ABBA	[2]...Acabou tudo, Snake?
+50:ABCF	[0]Não... ainda há o que fazer.
+50:ABE8	[2]...Não... pode ser...
+50:ABF3	[0]Isso mesmo... Holly?
+50:AC01	[2]Snake? Não me diga... eu?
+50:AC15	[0]...Hehehe... Chamo o carro de resgate?
+50:AC2F	[2]...Ah... que brincadeira de mau gosto.
+50:AC44	[0]Holly, vamos correr de uma vez até o ponto de resgate. ...Consegue me acompanhar?
+50:AC6A	[2]...Isso é um pedido de casamento?
+50:AC7C	[0]Se está assim, está tudo bem.
+50:AC8D	[2]Você me salvou, Snake.
+50:AC9C	[0]...
+50:ACA3	[2]O que foi?
+50:ACAB	[0]Não, é que não esperava que fosse tão bonita...
+50:ACC0	[2]Ah, diferente do que imaginava?
+50:ACCF	[0]Devia ter me juntado a você antes.
+50:ACE4	[2]Snake, sobre o Dr. Marv... parece que está bem.
+50:AD03	[0]Parece? Disse que fez contato...
+50:AD19	[2]Não é que o vi. Ele está preso em algum lugar... mas soltou um pombo-correio. Deve ter uma pista escrita nele.
+50:AD63	[0]Pombo? ...Onde ele está?
+50:AD72	[2]Eu o achei, mas ele fugiu por pouco... subiu pelo poço do elevador da Torre.
+50:ADB0	[0]No terraço?!
+50:ADBB	[2]O pessoal daqui procura desesperado. Se não pegarmos antes deles, perdemos a única pista do doutor.
+50:ADF8	[0]Caça ao pombo, é? E você?
+50:AE0C	[2]Só ia atrapalhar. Quero juntar mais informações. Minha nota caiu... ultimamente.{p}Depois do que passei, não fico quieta assim!
+50:AE6A	[0]Ainda bem... Não exagere.
+50:AE7D	[2]Podem grampear, então vou mudar de frequência. É a 140.76, Snake.
+50:AEA9	[2]E fiz uma cópia do cartão. O cartão 4, use...
+50:AECB	[2]Até mais, Snake... Até depois.
+50:AEDF	[0]Holly!
+50:AEE7	[2]Quê?...
+50:AEF0	[0]Isso foi a despedida de namorados.
+50:AF08	[2]...Então, e nós? ...O que se diz?
+50:AF23	[0]Vivos, a gente pode se ver sempre...
+50:AF36	[2]...Entendi.
+50:AF42	[0]Aqui é Snake... Cheguei ao ponto de infiltração.
+50:AF5F	[1]Snake... Pontual como sempre.
+50:AF7B	[1]Certo... Iniciar Operação Intruder F014.{p}Vou repetir a missão: infiltre-se em Zanzibar Land e resgate o biólogo tcheco Kio Marv, sequestrado por eles.{p}Snake, ligue o novo equipamento: o sensor de movimento.
+50:B00F	[0]Entendido... Ligando o sensor.
+50:B021	[1]Os pontos brancos no radar são os inimigos. O ponto vermelho é você.
+50:B04E	[1]Além do movimento, o radar tem vários outros sensores. Ele avisa quando houver perigo por perto.
+50:B091	[0]Qual é o alcance do radar?
+50:B0A2	[1]A área em que você está e as oito em volta: nove telas ao todo. Mas ele pode falhar em locais fechados e apertados.{p}Se o inimigo achar você, o radar também para: ele usa partículas Minovsky para causar interferência.
+50:B11F	[0]Entendido. E onde está o doutor Marv?
+50:B137	[1]Hum... Há um transmissor implantado em um dente do doutor Marv.{p}Quando você chegar perto, ele vai aparecer no radar como um ponto vermelho.
+50:B182	[0]Então é só procurar o ponto vermelho...
+50:B19D	[1]Snake... A partir de agora, use a frequência 140.85 para falar comigo.{p}Boa sorte... Câmbio.

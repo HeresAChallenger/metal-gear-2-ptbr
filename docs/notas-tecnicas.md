@@ -1,0 +1,32 @@
+# Notas técnicas
+
+A base destas notas é o estudo [antxiko/MetalGear2-disassembly](https://github.com/antxiko/MetalGear2-disassembly). Os endereços usam o formato banco:endereço, com bancos de 8 KB, em hexadecimal depois dos dois-pontos.
+
+## ROM
+
+- Original: 512 KB, mapper Konami SCC, 64 bancos.
+- Em português: 1 MB. As falas ficam nos bancos 64 em diante e o prólogo, no banco 126.
+- `iguala_crc()` ajusta os 4 últimos bytes, sem uso, para manter o CRC32 da original. O core de MSX do MiSTer escolhe o mapper por esse número.
+
+## Falas
+
+- No original, bancos 48 e 49 (rádio) e 50 e 51 (cenas, itens, nomes e menus), sem compressão.
+- Códigos: `FF` fim; `FE` nova linha; `FD` espera tecla; `FC` abre outra janela; `FB` espera e termina; `76` a `7F` e `D4` a `DF` dizem quem fala. Um primeiro byte menor que 4 é a velocidade.
+- No lugar de cada mensagem original ficam os 2 primeiros bytes dela, o banco novo e o ponteiro. A rotina em 01:6671 (`hook.asm`) segue esse ponteiro e guarda o banco em `F39A`.
+- A janela tem 4 linhas, de 21 letras (16 na estreita). A última linha perde uma letra para o cursor.
+- Nomes de quem fala com mais de 5 letras usam letras estreitas, duas por caractere.
+
+## Fonte
+
+- Letras de 8 x 8 no banco 46: 97E2 (códigos `00` a `75`), 9B92 (`80` a `D3`) e 9E32 (`E0` a `ED`).
+- As letras de `fonte_ptbr.py` ocupam o lugar dos kana.
+
+## Prólogo e final
+
+- O prólogo original usa kanji desenhados no banco 60. Eles dão lugar à fonte de 8 x 8. O leitor novo fica em 14:A7DE.
+- `elenco()` regrava os nomes do elenco em 54:BCE1.
+- A conversa do final corre sozinha e só aceita uma janela por fala.
+
+## Patch
+
+O patch é BPS porque esse formato copia da ROM do usuário os trechos do jogo original e confere se a ROM é a certa.

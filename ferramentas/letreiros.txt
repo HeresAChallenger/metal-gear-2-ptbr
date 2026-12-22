@@ -1,0 +1,114 @@
+# Quem fala
+51:B424	SNAKE
+51:B42A	CAMPBELL
+51:B430	HOLLY
+51:B435	MILLER
+51:B43A	NORDEN
+51:B43F	KESSLER
+51:B444	NATASHA
+51:B44A	MARV
+51:B44E	PETRO
+51:B452	FOX
+51:B456	BOSS
+51:B45B	BLACK
+51:B461	COP
+51:B465	RUNNING
+51:B46B	RED
+51:B46F	BOX
+51:B473	PREDATOR
+51:B479	PILOTO
+51:B47F	CRIANÇA
+51:B483	SOLDADO
+# Itens, menus e descrições
+51:B1D9	 obtido.
+51:B1E4	Inútil./Jogar fora!
+51:B1F9	Espinha
+51:B200	Cocô de pombo
+51:B206	Pele de cobra
+51:B20E	Braço de manequim
+51:B218	Rato morto
+51:B220	Lista de bugs
+51:B22A	Bituca
+51:B233	Casca de banana
+51:B23A	Konami Paradigm
+51:B244	Lata vazia
+51:B2C4	Pistola
+51:B2CA	Submetralhadora
+51:B2D2	Granada
+51:B2D8	Míssil antiaéreo
+51:B2E1	Míssil teleguiado
+51:B2EA	Explosivo C4
+51:B2F6	Mina
+51:B2FA	Manta camuflada
+51:B306	Gás paralisante
+51:B30E	Camundongo
+51:B312	Isqueiro
+51:B317	Cabo de aço
+51:B31C	Silenciador
+51:B323	Cigarro
+51:B327	Binóculo
+51:B32F	Visor noturno
+51:B336	Máscara de gás
+51:B33C	Colete à prova
+51:B345	Tanque de O2
+51:B34C	Detector de minas
+51:B354	Asa-delta
+51:B35C	Caixa papelão
+51:B362	Balde
+51:B366	Antigripal
+51:B36C	Fita cassete
+51:B374	Ovo ?
+51:B37A	Broche
+51:B37F	Cartão vermelho
+51:B387	Cartão azul
+51:B38F	Cartão verde
+51:B398	Cartão 1
+51:B39E	Cartão 2
+51:B3A4	Cartão 3
+51:B3AA	Cartão 4
+51:B3B0	Cartão 5
+51:B3B6	Cartão 6
+51:B3BC	Cartão 7
+51:B3C2	Cartão 8
+51:B3C8	Cartão 9
+51:B3CE	Spray
+51:B3D3	Cartucho
+51:B3DA	Ração B1
+51:B3E3	Ração B2
+51:B3EC	Ração B3
+51:B3F5	Munição
+51:B4F5	Nada !!
+51:B546	Pistola (Beretta M92)/Padrão do exército/dos EUA. Aceita/silenciador.
+51:B59A	SMG (Ingram M11)/SMG leve dos EUA./Rajada com o botão./Aceita silenciador.
+51:B5ED	Granada (M68)/Granada dos EUA./Explode ao tocar/o chão, no alvo.
+51:B63B	Míssil (Stinger)/Antiaéreo. Mova a/mira no radar e/atire com o botão.
+51:B690	Míssil (M47 Dragon)/Guiado por cursor:/após disparar, leve/o míssil até o alvo.
+51:B6E7	Explosivo C4/Explosivo plástico/moldável, leve e/muito potente.
+51:B70E	Mina (M78)/Botão arma; rasteje/por cima e recolha./Máx. 16 no radar.
+51:B761	Gás paralisante/Granada antimotim./Solta gás CN1 para/onde o vento sopra.
+51:B7B3	Camundongo (Jerry 2)/Robô isca que acha/armadilhas. Botão:/corre para a frente.
+51:B808	Manta (Phantom 07)/Camufla em qualquer/VRAM. Botão arma;/passe e recolha.
+51:B866	Isqueiro (JR Tokai)./Isqueiro de 100 ienes/vende em todo lugar./Uso desconhecido.
+51:B89A	Cigarro Lucky Striker/O favorito de Snake./Na guerra, até ele/precisa relaxar.
+51:B8F2	Colete (S.P.S.)/À prova de balas./Corta o dano pela/metade, só de balas.
+51:B943	Máscara de gás/No gás tóxico, dobra/o medidor de O2./Vale para gás também.
+51:B99F	Detector de minas/Equipado, vê minas/no radar como pontos/brancos, até as suas.
+51:B9E7	Tanque de oxigênio/Na água, dobra o O2 e/aumenta o mergulho./Volta cheio ao subir.
+51:BA39	Binóculo (Nikos F500)/Mostra as telas ao/redor de você.
+51:BA77	Caixa de papelão/Caixa comum, com/etiqueta p/ Zanzibar./Uso desconhecido.
+51:BABF	Balde/Balde de metal de/limpeza. Resistente./Uso desconhecido.
+51:BAF4	Asa-delta/Sem valor em combate./Uso desconhecido.
+51:BB19	Visor noturno/Vê no escuro como se/fosse dia. Equipado,/vê em qualquer breu.
+51:BB5A	Ovo/Achado no biolab. Não/parece comestível./Uso desconhecido.
+51:BB84	Fita cassete/Estava no armário de/Natasha. Tem o hino/de Zanzibar Land.
+51:BBBC	Cartucho/Jogo que Marv deixou./Esconde o microfilme/da OILIX.
+51:BBF4	Antigripal/Contra espirro, nariz/e olhos escorrendo./Adultos: 1 cápsula.
+51:BC4E	Broche/De Natasha, com o/símbolo de Zanzibar./Tem o perfume dela.
+51:BC94	Spray (Mrs. Spray)/Laca inflamável./Longe do fogo./Cinza metálico.
+51:BCE7	Cartão/Cartão IC usado em/Zanzibar Land.
+51:BD04	Cartão vermelho/Mestre: vale pelos/cartões 1 a 3.
+51:BD25	Cartão azul/Mestre: vale pelos/cartões 4 a 6.
+51:BD46	Cartão verde/Mestre: vale pelos/cartões 7 a 9.
+51:BD68	Ração C (unidade B1)/Recupera com o botão./Carne, ovos, atum,/chocolate, biscoito.
+51:BDBB	Ração C (unidade B2)/Recupera com o botão./Feijão com almôndega,/salsicha, batata.
+51:BE0D	Ração C (unidade B3)/Recupera com o botão./Presunto, frango,/massa, queijo e café.

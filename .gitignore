@@ -1,0 +1,10 @@
+# Nunca versionar o jogo nem arquivos derivados dele
+*.rom
+*.ROM
+*.bin
+*.mx2
+*.dsk
+*.zip
+*.7z
+originais_jp.txt
+__pycache__/

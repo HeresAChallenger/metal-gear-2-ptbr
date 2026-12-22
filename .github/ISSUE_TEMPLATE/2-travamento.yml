@@ -1,0 +1,45 @@
+name: Travamento ou problema técnico
+description: O jogo não abre, trava, mostra a tela corrompida ou o patch não aplica
+title: "[Técnico] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Por favor, não envie ROMs nem links para ROMs.
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que aconteceu
+      description: Conte o que você fez antes do problema e, se puder, arraste para cá uma foto ou captura.
+    validations:
+      required: true
+  - type: dropdown
+    id: onde
+    attributes:
+      label: Onde você joga
+      options: [MiSTer FPGA, openMSX, blueMSX, MSX real com cartucho flash, Outro]
+    validations:
+      required: true
+  - type: input
+    id: detalhes
+    attributes:
+      label: Versão do emulador ou core, ou modelo do MSX e do cartucho
+  - type: dropdown
+    id: original
+    attributes:
+      label: O mesmo problema acontece com a ROM japonesa original?
+      options: ["Não", "Sim", "Não testei"]
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da tradução
+      value: beta 3
+    validations:
+      required: true
+  - type: input
+    id: sha
+    attributes:
+      label: SHA-256 da ROM em português
+      description: Opcional. Ajuda a saber se o patch foi aplicado na ROM certa.

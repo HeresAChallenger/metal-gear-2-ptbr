@@ -1,0 +1,13 @@
+# tela<TAB>X<TAB>Y<TAB>quadros por letra<TAB>texto (/ força mudança de linha)
+1	32	72	6	Fim dos anos 1990.../O mundo estava prestes a/entrar em uma era/de estabilidade.
+2	8	8	4	O degelo entre as grandes potências, como EUA e URSS ou URSS e China, levou os conflitos regionais à conciliação. A "ameaça nuclear" que afligiu este século já era coisa do passado.
+3	8	32	6	Mas havia quem não/gostasse da paz...
+4	48	80	6	No Oriente Médio,/a tensão aumentava.
+5	8	144	4	Em Zanzibar Land, pequeno país vizinho da URSS, da China e do Oriente Médio, surgiu um regime militar.
+6	8	112	4	Zanzibar Land atacou depósitos de ogivas a desmontar no mundo todo e roubou as que ainda restavam. Única potência nuclear do planeta, passou a invadir seus vizinhos sem distinção.
+7	24	64	6	No mundo que abriu mão das/armas nucleares, a "ameaça/nuclear" voltava a brotar.
+8	8	112	4	Enquanto isso, o petróleo da Terra, que deveria durar 30 anos, acabou antes do previsto. Sem energia alternativa segura, o mundo enfrentou uma grave crise energética.
+9	8	148	4	Foi então que o biólogo tcheco Dr. Kio Marv criou o OILIX, um micro-organismo que produz petróleo de alta pureza.
+10	120	40	4	A disputa pelo OILIX deixou o mundo em tensão de novo. Marv deixou seu país para ir a um congresso nos EUA, mas foi raptado no caminho por Zanzibar Land.
+11	120	72	4	Com as armas nucleares e o OILIX, Zanzibar Land quer garantir a supremacia militar.
+12	32	80	6	Um micro-organismo de/poucos mícrons está/prestes a mover o mundo.
