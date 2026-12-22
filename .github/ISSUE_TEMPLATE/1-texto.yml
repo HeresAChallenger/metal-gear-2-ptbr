@@ -29,6 +29,6 @@ body:
     id: versao
     attributes:
       label: Versão da tradução
-      value: beta 3
+      value: beta 6
     validations:
       required: true

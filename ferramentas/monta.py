@@ -4,9 +4,10 @@
 Uso: monta.py ROM_JP textos.txt letreiros.txt SAIDA.rom [--teste]
 
 - Os kana da fonte (bancos 46-47) dão lugar às letras de fonte_ptbr.py.
-- A ROM passa de 512 KB para 1 MB; as mensagens vão para os bancos 64 em diante.
-  No lugar da mensagem original fica [byte 0][byte 1][banco][ponteiro], que a
-  rotina nova em p01:6671 segue. Os bytes 0 e 1 continuam lá porque o jogo lê o
+- A ROM continua com 512 KB. As mensagens vão comprimidas (pares de códigos, até
+  12 níveis) para os lugares das japonesas e para o espaço dos kanji do prólogo, no
+  banco 60. No lugar da mensagem original fica [byte 0][byte 1][banco][ponteiro],
+  que a rotina nova em p01:6671 segue; a do banco 60 descomprime letra a letra. Os bytes 0 e 1 continuam lá porque o jogo lê o
   segundo para saber quem fala.
 - textos.txt: "48:9636<TAB>texto". [n] = quem fala, {p} = espera tecla e limpa,
   {j} = nova janela, {vN} = velocidade. A quebra de linha é automática.
@@ -20,6 +21,7 @@ import os
 import re
 import sys
 import zlib
+from collections import Counter
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
@@ -27,7 +29,10 @@ from fonte_ptbr import ORDEM, letra  # noqa: E402
 
 SHA_JP = "43b7fab533abeb87313919ec1fc7bc732d7b0ebfacede1e4f89d8295160384f2"
 BANCO = 0x2000
-MOTOR = bytes.fromhex("f53a9af3c33c413a97cab720123aafcab7200c3a01cafe042005cd1d411803cd224123237e329af3237e23666f18d10e0218060e0118020e04212de27ea7201a3a07cae63028093601c9")
+# ferramentas/hook512.asm, letra512.asm e decodifica.asm
+MOTOR = bytes.fromhex("f53a9af3c3a3413a97cab720123aafcab7200c3a01cafe042005cd1d411803cd224123237e329af3237e23666f18d10e0218060e0118020e04212de27ea7201a3a07cae63028093601c9")
+LETRA = bytes.fromhex("cdcc66cd70871806f53e3cc32c42")
+DECODIFICA = bytes.fromhex("2a23e27cb528123a9bf3b7280c3d329bf3219cf3856f7e1815af329bf3cd6a662a23e2545d232223e22a25e2197e26886f4f7e3c28143d5724463a9bf3219cf3856f70219bf3347a18e479c9")
 MAPA = json.load(open(os.path.join(AQUI, "mapa_textos.json")))
 
 LIVRES = list(range(0x25, 0x76)) + list(range(0x80, 0xD4))
@@ -184,6 +189,8 @@ def poe_letra(rom, cod, g):
 
 def motor(rom):
     rom.poe(1, 0x666A, MOTOR)
+    rom.poe(1, 0x66C4, LETRA)
+    rom.poe(60, 0x8770, DECODIFICA)
     rom.poe(1, 0x6547, bytes([0x71, 0x66]))                    # call 6671
     rom.poe(1, 0x65AE, bytes([0x9D, 0x66, 0xA1, 0x66, 0x99, 0x66]))
 
@@ -195,6 +202,8 @@ def nome_estreito(rom, nome, usados):
         dupla = nome[i:i + 2]
         if dupla not in usados:
             cod = LIVRES[len(ORDEM) + len(usados)]
+            if end_letra(cod) + 8 > VAO_ENERGIA[0]:
+                raise SystemExit("sem lugar para mais nomes estreitos")
             g = [ESTREITA[c].split() for c in dupla] + [["000"] * 7] * (2 - len(dupla))
             poe_letra(rom, cod, bytes(int("%s0%s0" % (g[0][y], g[1][y]), 2) for y in range(7)) + b"\0")
             usados[dupla] = cod
@@ -221,9 +230,122 @@ def fixos(rom):
     rom.poe(8, 0xBD14, codifica("Vai lá!") + b"\xff")
 
 
+# "ENERGIA" sobre a barra de vida, no lugar de LIFE: 4 caracteres de 8x8 novos
+ENERGIA = ("777.7..7.777.777...777.7..77.",
+           "7...77.7.7...7..7.7....7.7..7",
+           "77..7.77.77..777..7.77.7.7777",
+           "7...7..7.7...7..7.7..7.7.7..7",
+           "777.7..7.777.7..7..777.7.7..7")
+# "VIDA" na janela de alerta, no lugar de LIFE (8 = letra, f = sombra, 9 = fundo)
+VIDA = ("8..8.8.888...88.",
+        "8..8.8.8..8.8..8",
+        "8..8.8.8..8.8..8",
+        "8..8.8.8..8.8888",
+        "8..8.8.8..8.8..8",
+        "8..8.8.8..8.8..8",
+        ".88..8.888..8..8")
+# "NÍVEL" na mesma janela, no lugar de LEVEL
+NIVEL = (".....8............",
+         "....8.............",
+         "8..8...8.8.888.8..",
+         "88.8.8.8.8.8...8..",
+         "88.8.8.8.8.8...8..",
+         "8.88.8.8.8.88..8..",
+         "8.88.8.8.8.8...8..",
+         "8..8.8.8.8.8...8..",
+         "8..8.8..8..888.888")
+# fim dos desenhos dos kana (códigos 0xC3-0xD3), sem uso na tradução
+VAO_ENERGIA = (0x9DAA, 0x9E32)
+
+
+def energia(rom):
+    """LIFE vira ENERGIA no marcador e VIDA na janela de alerta; LEVEL vira NÍVEL."""
+    linhas = [""] * 3 + ["." + l for l in ENERGIA]
+    desenho = b"".join(bytes(int("".join("01"[x == "7"] for x in l.ljust(32, ".")[8 * c:8 * c + 8]), 2)
+                             for l in linhas) for c in range(4))
+    a, fim = VAO_ENERGIA
+    lista = rom.le_par(46, 0x8037, 85) + bytes([4, 3, 0xD8, a & 0xFF, a >> 8, 0xFF])
+    mosaico = bytes([0x80, 0xD8, 0xD9, 0xDA, 0xDB, 0x8B, 0x80, 0x80, 0x80, 0x80])
+    end_lista = a + len(desenho)
+    end_mosaico = end_lista + len(lista)
+    tudo = desenho + lista + mosaico
+    if a + len(tudo) > fim:
+        raise SystemExit("ENERGIA não cabe")
+    rom.poe(46, a, tudo)
+    rom.poe(1, 0x6E06, bytes([end_lista & 0xFF, end_lista >> 8]))        # ld hl,lista
+    rom.poe(1, 0x6FFD, bytes([end_mosaico & 0xFF, end_mosaico >> 8]))    # ld hl,mosaico
+    rom.poe(1, 0x7003, bytes([5]))                                       # 2 x 5, era 2 x 3
+
+    rotulo_alerta(rom, 9, VIDA, 6, 3, 9)
+    rotulo_alerta(rom, 0, NIVEL, 1, 3, 11)
+
+
+def rotulo_alerta(rom, tile, desenho, x0, y0, ultima):
+    """Letras com sombra num rótulo de 24 x 16 da janela de alerta (caracteres 0xC0 + tile)."""
+    letras = {(x0 + x, y0 + y) for y, l in enumerate(desenho) for x, t in enumerate(l) if t == "8"}
+    sombra = {(x + 1, y) for x, y in letras} | {(x, y + 1) for x, y in letras if y == ultima}
+    planos = {"8": (0, 0), "f": (1, 1), "9": (1, 0)}
+    for c in range(6):
+        end = 0x82BD + 16 * (tile + c)
+        d = bytearray(rom.le_par(46, end, 16))
+        for y in range(8):
+            for x in range(8):
+                px, py = c % 3 * 8 + x, c // 3 * 8 + y
+                if x0 <= px <= x0 + len(desenho[0]) and y0 <= py <= ultima + 1:
+                    cor = "8" if (px, py) in letras else "f" if (px, py) in sombra else "9"
+                    bit = 0x80 >> x
+                    for p in range(2):
+                        d[2 * y + p] = d[2 * y + p] & ~bit | bit * planos[cor][p]
+        rom.poe(46, end, d)
+
+
+# funções da equipe na abertura (p13:8E88): letras de 8 x 8 da página 2, [código][avanço]
+CARGOS = ["PROGRAMAÇÃO DO JOGO", "PROGRAMAÇÃO DO JOGO", "PROGRAMAÇÃO DAS CENAS", "DESIGN DE PERSONAGENS",
+          "DESIGN DE PERSONAGENS", "APOIO EM PERSONAGENS", "ROTEIRO", "DESIGN MECÂNICO", "COMPOSIÇÃO MUSICAL",
+          "EFEITOS SONOROS", "DESIGN DO JOGO"]
+CARGO_LETRAS = {c: 0x26 + i for i, c in enumerate("AÃCDEFGHILMNOPRSTUÇÂ")}
+CARGO_LETRAS["J"] = 0x3E
+# as letras novas ficam no lugar de B, W e Y, que as letras pequenas nunca usam
+CARGO_NOVAS = {"Ã": ".## ##. ... .#. #.# ### #.# #.#", "Â": ".#. #.# ... .#. #.# ### #.# #.#",
+               "Ç": ".## #.. #.. #.. #.. .## .#. ##."}
+CARGOS_INICIO = 0xBC64          # no banco 58, antes das mensagens comprimidas
+
+
+def cargos(rom):
+    for c, g in CARGO_NOVAS.items():
+        rom.poe(52, 0x8872 + 8 * (CARGO_LETRAS[c] - 0x26),
+                bytes(int(l.replace(".", "0").replace("#", "1"), 2) << 5 for l in g.split()))
+    end, feitos = CARGOS_INICIO, {}
+    for i, texto in enumerate(CARGOS):
+        letras = []
+        for c in texto:
+            if c == " ":
+                letras[-1][1] += 4
+            else:
+                letras.append([CARGO_LETRAS[c], {"I": 2, "M": 6, "N": 6}.get(c, 4)])
+        # centrado onde estava o texto em inglês
+        velho = int.from_bytes(rom.le_par(13, 0x8FE0 + 2 * i, 2), "little")
+        largura = 0
+        while rom.le_par(52, velho + 1, 1) != b"\xff":
+            largura += rom.le_par(52, velho + 1, 1)[0]
+            velho += 2
+        x = rom.le_par(13, 0x8FB5 + 2 * i, 1)[0] + (largura - sum(l[1] for l in letras[:-1])) // 2 & ~1
+        rom.poe(13, 0x8FB5 + 2 * i, bytes([x]))
+        if texto not in feitos:
+            letras[-1][1] = 0xFF
+            dados = bytes(b for l in letras for b in l)
+            rom.poe(58, end, dados)
+            feitos[texto] = end
+            end += len(dados)
+        a = feitos[texto]
+        rom.poe(13, 0x8FE0 + 2 * i, bytes([a & 0xFF, a >> 8]))
+    rom.poe(13, 0x8EC1, bytes([0x93, 0x41]))        # call bancos_58, era bancos_53
+    return end
+
+
 # prólogo (p14:A323-A51E): em cada tela, onde está o LD HL,lista / LD A,ritmo / LD DE,posição
 TELAS = [0xA326, 0xA353, 0xA3A0, 0xA3BC, 0xA3D6, 0xA414, 0xA430, 0xA44A, 0xA48A, 0xA4A5, 0xA4ED, 0xA50A]
-BANCO_PROLOGO = 126
+BANCO_PROLOGO = 60
 
 
 def quebra_linhas(texto, largura):
@@ -245,8 +367,8 @@ def prologo(rom, nome):
     for cod in list(range(0x76)) + list(range(0x80, 0xD4)) + list(range(0xE0, 0xEE)):
         rom.poe(60, 0x8000 + 8 * cod, rom.le_par(46, end_letra(cod), 8))
     # desenho: origem (código & 31, código >> 5), 8 pontos por letra, 12 por linha,
-    # com fundo preto (0xC0 em vez de 0xC8) para o texto se ler por cima das figuras
-    rom.poe(14, 0xA582, bytes.fromhex("79e61f07070767" "790f0fe6386f" "3a37ca878787" "ed5b33ca8257" "010808" "3ec0"))
+    # com o fundo transparente, como no original
+    rom.poe(14, 0xA582, bytes.fromhex("79e61f07070767" "790f0fe6386f" "3a37ca878787" "ed5b33ca8257" "010808" "3ec8"))
     rom.poe(14, 0xA5BB, b"\x0c")
     # a paleta do desenho começa a subir na primeira letra
     rom.poe(14, 0xA37C, b"\0")
@@ -255,7 +377,7 @@ def prologo(rom, nome):
     rom.poe(14, 0xA570, bytes.fromhex("cddea7" + "00" * 5))
     rom.poe(14, 0xA7DE, bytes([0xF3, 0x3E, BANCO_PROLOGO, 0x32, 0x00, 0x90, 0x2A, 0x31, 0xCA, 0x7E, 0x23, 0x22,
                                0x31, 0xCA, 0xF5, 0x3E, 13, 0x32, 0x00, 0x90, 0xF1, 0xFB, 0xC9]))
-    end = 0x8000
+    end = 0x8A00                    # detrás da rotina e das tabelas de pares
     telas = [l.rstrip("\n").split("\t") for l in open(nome, encoding="utf-8") if l[0] != "#"]
     for onde, (n, x, y, ritmo, texto) in zip(TELAS, telas, strict=True):
         x, y = int(x), int(y)
@@ -268,6 +390,7 @@ def prologo(rom, nome):
         rom.poe(14, onde + 4, bytes([int(ritmo)]))
         rom.poe(14, onde + 6, bytes([y, x]))
         end += len(dados)
+    return end
 
 
 # nomes do elenco, no final (p54): dois caracteres por letra e o avanço em pontos
@@ -314,8 +437,65 @@ def elenco(rom):
     rom.poe(13, 0x9C9A + 2 * 2 + 1, b"\x58")    # KESSLER tem uma letra a mais, à esquerda do retrato
 
 
+def comprime(mensagens):
+    """Troca os pares mais comuns por códigos sem uso. Devolve (mensagens, esq, dir).
+
+    Ficam de fora os dois primeiros bytes (velocidade e quem fala, que o jogo lê
+    direto) e o 0xFC com o byte seguinte (velocidade da janela nova).
+    """
+    usados = {b for m in mensagens for b in m} | {0xF8, 0xFB, 0xFC, 0xFD, 0xFE, 0xFF}
+    livres = [c for c in range(4, 256) if c not in usados]
+    seq = []
+    for m in mensagens:
+        preso = [i < 2 or m[i] == 0xFC or m[i - 1] == 0xFC for i in range(len(m))]
+        seq.append([list(m), preso])
+    esq, dir_, fundo = bytearray(b"\xff" * 256), bytearray(256), Counter()
+    for cod in livres:
+        conta = Counter()
+        for m, preso in seq:
+            antes = -2
+            for i in range(len(m) - 1):
+                if preso[i] or preso[i + 1]:
+                    continue
+                par = m[i], m[i + 1]
+                if antes == i - 1 and m[i - 1] == m[i] == m[i + 1]:
+                    continue
+                conta[par] += 1
+                antes = i
+        par = next((p for p, n in conta.most_common() if n > 2 and max(fundo[p[0]], fundo[p[1]]) < 11), None)
+        if par is None:
+            break
+        esq[cod], dir_[cod] = par
+        fundo[cod] = 1 + max(fundo[par[0]], fundo[par[1]])
+        for m, preso in seq:
+            i = 0
+            while i < len(m) - 1:
+                if (m[i], m[i + 1]) == par and not (preso[i] or preso[i + 1]):
+                    m[i:i + 2] = [cod]
+                    preso[i:i + 2] = [False]
+                i += 1
+    return [bytes(m) for m, _ in seq], bytes(esq), bytes(dir_)
+
+
+def expande(dados, esq, dir_):
+    """O mesmo que a rotina do jogo; serve de conferência."""
+    out, pilha, fundo = bytearray(), [], 0
+    for c in dados:
+        pilha.append(c)
+        while pilha:
+            c = pilha.pop()
+            while esq[c] != 0xFF:
+                pilha.append(dir_[c])
+                fundo = max(fundo, len(pilha))
+                c = esq[c]
+            out.append(c)
+    if fundo > 12:
+        raise SystemExit("pilha de pares funda demais")
+    return bytes(out)
+
+
 def iguala_crc(d, alvo):
-    """Escolhe os 4 últimos bytes (banco 127, sem uso) para o CRC32 dar o valor pedido.
+    """Escolhe os 4 últimos bytes (enchimento do banco 63) para o CRC32 dar o valor pedido.
 
     O core de MSX do MiSTer escolhe o mapper pelo CRC32; com o da ROM original ele
     reconhece a ROM traduzida como Konami SCC sem mudar a base de dados.
@@ -339,42 +519,41 @@ def iguala_crc(d, alvo):
 def monta(jp, textos, letreiros, teste=False):
     if hashlib.sha256(jp).hexdigest() != SHA_JP:
         raise SystemExit("esta não é a ROM japonesa original esperada")
-    rom = Rom(jp + b"\xff" * len(jp))
+    rom = Rom(jp)
     fonte(rom)
     motor(rom)
     fixos(rom)
-    prologo(rom, os.path.join(AQUI, "prologo.txt"))
+    energia(rom)
+    fim_cargos = cargos(rom)
+    fim_prologo = prologo(rom, os.path.join(AQUI, "prologo.txt"))
     elenco(rom)
-    livres, falta = [], []
-    espaco, end = 64, 0x8000
+    falta, dados, cabecas = [], [], []
     for m in MAPA["mensagens"]:
         ident = m["id"]
         esp, a = int(ident[:2]), int(ident[3:], 16)
         texto = textos.pop(ident, None)
         if texto is None:
             falta.append(ident)
-            if not teste:
-                continue
             texto = "".join("[%d]" % q for q in m["quem"][:1]) + "Texto " + ident
-        dados = mensagem(texto, m)
-        if esp == 50 and 0x9D2C <= a <= 0x9F7D and 0xFD in dados:
+        d = mensagem(texto, m)
+        if esp == 50 and 0x9D2C <= a <= 0x9F7D and 0xFD in d:
             raise SystemExit("a conversa do final corre sozinha e só aceita uma janela: " + ident)
-        if end + len(dados) > 0xC000:
-            espaco, end = espaco + 2, 0x8000
-        rom.poe_par(espaco, end, dados)
-        rom.poe_par(esp, a + 2, bytes([espaco, end & 0xFF, end >> 8]))
-        end += len(dados)
-        if esp == 50 and m["tam"] > 5:
-            livres.append([a + 5, a + m["tam"]])
+        dados.append(d)
+        cabecas.append((esp, a, a + m["tam"]))
     if textos:
         raise SystemExit("endereços desconhecidos: " + ", ".join(textos))
     if falta and not teste:
         raise SystemExit("faltam %d mensagens: %s" % (len(falta), " ".join(falta[:20])))
 
-    # o espaço livre não pode engolir o cabeçalho de outra mensagem
-    cabecas = [int(m["id"][3:], 16) for m in MAPA["mensagens"] if m["id"].startswith("50:")]
-    for v in livres:
-        v[1] = min([c for c in cabecas if v[0] <= c < v[1]] + [v[1]])
+    # o lugar das mensagens japonesas, menos os 5 bytes do cabeçalho de cada uma; o
+    # espaço livre não pode engolir o cabeçalho de outra
+    livres = {48: [], 50: []}
+    for esp, a, z in cabecas:
+        z = min([c for e, c, _ in cabecas if e == esp and a < c < z] + [z])
+        if z - a < 5:
+            raise SystemExit("sem lugar para o cabeçalho de %d:%04X" % (esp, a))
+        livres[esp].append([a + 5, z])
+
     duplas = {}
     for l in MAPA["letreiros"]:
         ident = l["id"]
@@ -384,21 +563,54 @@ def monta(jp, textos, letreiros, teste=False):
                 raise SystemExit("falta o letreiro " + ident)
             continue
         if l["nome"] and len(texto) > 5:
-            dados = nome_estreito(rom, texto, duplas) + b"\xff"
+            d = nome_estreito(rom, texto, duplas) + b"\xff"
         else:
-            dados = b"\xfe".join(codifica(x) for x in texto.split("/")) + b"\xff"
+            d = b"\xfe".join(codifica(x) for x in texto.split("/")) + b"\xff"
         a = int(ident[3:], 16)
-        if len(dados) > l["tam"]:
+        if len(d) > l["tam"]:
             if not l["ponteiros"]:
-                raise SystemExit("letreiro fixo comprido demais: %s (%d > %d)" % (ident, len(dados), l["tam"]))
-            vao = next((v for v in livres if v[1] - v[0] >= len(dados)), None)
-            if vao is None:
+                raise SystemExit("letreiro fixo comprido demais: %s (%d > %d)" % (ident, len(d), l["tam"]))
+            vaos = [v for v in livres[50] if v[1] - v[0] >= len(d)]
+            if not vaos:
                 raise SystemExit("sem espaço para os letreiros")
+            vao = min(vaos, key=lambda v: v[1] - v[0])
             a = vao[0]
-            vao[0] += len(dados)
+            vao[0] += len(d)
             for p in l["ponteiros"]:
                 rom.poe_par(50, p, bytes([a & 0xFF, a >> 8]))
-        rom.poe_par(50, a, dados)
+        rom.poe_par(50, a, d)
+
+    curtos, esq, dir_ = comprime(dados)
+    for d, c in zip(dados, curtos):
+        assert expande(c, esq, dir_) == d and c[:2] == d[:2]
+    rom.poe(60, 0x8800, esq)
+    rom.poe(60, 0x8900, dir_)
+    # vãos em (banco, início, fim) na janela 0xA000, sem atravessar de um banco para outro
+    vaos = [[60, 0x2000 + fim_prologo, 0xBC58]] + [[b, i, 0xC000] for b, i in ((58, fim_cargos), (61, 0xBC64))]
+    for esp in livres:
+        for a, z in livres[esp]:
+            for banco, ini, fim in ((esp, 0x8000, 0xA000), (esp + 1, 0xA000, 0xC000)):
+                i, f = max(a, ini), min(z, fim)
+                if i < f:
+                    vaos.append([banco, i & 0x1FFF | 0xA000, (f - 1 & 0x1FFF | 0xA000) + 1])
+    for banco, i, f in vaos:
+        if banco in (58, 61) and set(rom.d[Rom.pos(banco, i):Rom.pos(banco, f - 1) + 1]) != {0xFF}:
+            raise SystemExit("o fim do banco %d não está livre" % banco)
+    lugar = {}
+    for k in sorted(range(len(curtos)), key=lambda k: -len(curtos[k])):
+        c = curtos[k]
+        if c not in lugar:
+            cabem = [v for v in vaos if v[2] - v[1] >= len(c)]
+            if not cabem:
+                raise SystemExit("os textos não cabem em 512 KB")
+            v = min(cabem, key=lambda v: v[2] - v[1])
+            rom.poe(v[0], v[1], c)
+            lugar[c] = v[0], v[1]
+            v[1] += len(c)
+        banco, e = lugar[c]
+        esp, a, _ = cabecas[k]
+        rom.poe_par(esp, a, c[:2] + bytes([banco, e & 0xFF, e >> 8]))
+    conta = sum(map(len, dados)), sum(map(len, curtos)), sum(v[2] - v[1] for v in vaos)
     # títulos das telas F2/F3, com posição fixa: [x][y]texto FE [x][y]texto FF
     rom.poe_par(50, 0xB4AD, bytes([0x30, 8]) + codifica("ARMAS".center(13)) + b"\xfe" +
                 bytes([0x88, 0x60]) + codifica("OPÇÃO ") + b"\xff")
@@ -406,7 +618,8 @@ def monta(jp, textos, letreiros, teste=False):
     if letreiros:
         raise SystemExit("letreiros desconhecidos: " + ", ".join(letreiros))
     iguala_crc(rom.d, zlib.crc32(jp))
-    return bytes(rom.d), falta, (espaco, end)
+    assert len(rom.d) == len(jp)
+    return bytes(rom.d), falta, conta
 
 
 if __name__ == "__main__":
@@ -416,4 +629,4 @@ if __name__ == "__main__":
     saida, falta, fim = monta(open(args[0], "rb").read(), le_textos(args[1]), le_textos(args[2]),
                               "--teste" in sys.argv)
     open(args[3], "wb").write(saida)
-    print("gravado %s, %d mensagens sem tradução, textos até p%d:%04X" % (args[3], len(falta), *fim))
+    print("gravado %s, %d mensagens sem tradução, textos de %d bytes em %d, sobram %d" % (args[3], len(falta), *fim))

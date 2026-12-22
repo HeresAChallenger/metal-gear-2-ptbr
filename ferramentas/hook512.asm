@@ -1,10 +1,10 @@
+; rotinas do banco 1 (0x6000). Montar com pasmo; ver monta.py
+VAR	equ 0f39ah		; banco da mensagem em curso (janela 0xA000)
+LETRAS	equ 08770h		; DECODIFICA, no banco 60
 	org 0666ah
-VAR	equ 0f39ah
-	; bancos del texto en curso
-	push af
+MAPA:	push af
 	ld a,(VAR)
-	jp 0413bh+1
-	; empieza: HL = cabecera [b0][b1][banco][lo][hi]
+	jp 041a3h
 HOOK:	ld a,(0ca97h)
 	or a
 	jr nz,A50
@@ -17,7 +17,7 @@ HOOK:	ld a,(0ca97h)
 	call 0411dh
 	jr LEE
 A50:	call 04122h
-LEE:	inc hl
+LEE:	inc hl			; [b0][b1][banco][lo][hi]
 	inc hl
 	ld a,(hl)
 	ld (VAR),a
@@ -26,7 +26,7 @@ LEE:	inc hl
 	inc hl
 	ld h,(hl)
 	ld l,a
-	jr 0666ah
+	jr MAPA
 LENTA:	ld c,2
 	jr LETRA
 RAPIDA:	ld c,1
@@ -41,5 +41,5 @@ LETRA:	ld hl,0e22dh
 	jr z,066bah
 	ld (hl),1
 	ret
-FIN:
+FIM:
 	end

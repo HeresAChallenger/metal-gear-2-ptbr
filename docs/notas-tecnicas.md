@@ -5,14 +5,15 @@ A base destas notas é o estudo [antxiko/MetalGear2-disassembly](https://github.
 ## ROM
 
 - Original: 512 KB, mapper Konami SCC, 64 bancos.
-- Em português: 1 MB. As falas ficam nos bancos 64 em diante e o prólogo, no banco 126.
+- Em português: também 512 KB. As falas vão comprimidas para o lugar das japonesas, para o espaço dos kanji do prólogo (banco 60) e para o fim, sem uso, dos bancos 58 e 61.
 - `iguala_crc()` ajusta os 4 últimos bytes, sem uso, para manter o CRC32 da original. O core de MSX do MiSTer escolhe o mapper por esse número.
 
 ## Falas
 
 - No original, bancos 48 e 49 (rádio) e 50 e 51 (cenas, itens, nomes e menus), sem compressão.
 - Códigos: `FF` fim; `FE` nova linha; `FD` espera tecla; `FC` abre outra janela; `FB` espera e termina; `76` a `7F` e `D4` a `DF` dizem quem fala. Um primeiro byte menor que 4 é a velocidade.
-- No lugar de cada mensagem original ficam os 2 primeiros bytes dela, o banco novo e o ponteiro. A rotina em 01:6671 (`hook.asm`) segue esse ponteiro e guarda o banco em `F39A`.
+- No lugar de cada mensagem original ficam os 2 primeiros bytes dela, o banco novo e o ponteiro. A rotina em 01:6671 (`hook512.asm`, `letra512.asm`) segue esse ponteiro e guarda o banco em `F39A`.
+- A compressão troca pares de códigos por um só, em até 12 níveis (`comprime()`): 41.278 bytes viram 24.374. A rotina em 60:8770 (`decodifica.asm`) devolve uma letra por vez, com tabelas em 60:8800 e 60:8900 e pilha a partir de `F39B`. O `monta.py` expande cada fala de volta e compara antes de gravar.
 - A janela tem 4 linhas, de 21 letras (16 na estreita). A última linha perde uma letra para o cursor.
 - Nomes de quem fala com mais de 5 letras usam letras estreitas, duas por caractere.
 
@@ -20,6 +21,12 @@ A base destas notas é o estudo [antxiko/MetalGear2-disassembly](https://github.
 
 - Letras de 8 x 8 no banco 46: 97E2 (códigos `00` a `75`), 9B92 (`80` a `D3`) e 9E32 (`E0` a `ED`).
 - As letras de `fonte_ptbr.py` ocupam o lugar dos kana.
+
+## Marcador, alerta e abertura
+
+- ENERGIA usa 4 caracteres novos (`D8` a `DB`), que com a lista de desenhos e o mosaico ficam em 46:9DAA, no lugar de kana sem uso.
+- VIDA e NÍVEL são redesenhados sobre os rótulos da janela de alerta (`rotulo_alerta()`).
+- As funções da equipe na abertura ficam em 58:BC64 (`cargos()`). Ç, Ã e Â ocupam o lugar de B, W e Y pequenos, sem uso.
 
 ## Prólogo e final
 
