@@ -29,7 +29,7 @@ Se o programa avisar que a ROM não confere, compare o SHA-256 dela com o da tab
 
 **openMSX e blueMSX:** abra a ROM nova como cartucho e escolha o mapper **Konami SCC**.
 
-**MiSTer FPGA (core MSX):** copie a ROM nova para a pasta de jogos do core e carregue-a no mesmo slot e com as mesmas opções da original. É preciso ter o módulo SDRAM.
+**MiSTer FPGA (core MSX):** copie a ROM nova para a pasta de jogos do core e carregue-a no mesmo slot e com as mesmas opções da original. É preciso ter o módulo SDRAM. A beta 6 foi testada no MiSTer e funciona.
 
 **MSX real, com cartucho flash:** ainda não testado. Desde a beta 4 a ROM traduzida tem 512 KB, como a original, que é o limite do mapper Konami SCC. O cartucho precisa aceitar esse mapper e ter o chip SCC ou compatível para a música sair completa. Se você testar, conte como foi.
 
