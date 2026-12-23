@@ -25,7 +25,7 @@ Aplique o patch sempre na ROM japonesa original, nunca numa ROM já traduzida, n
 A tradução é a mesma nos dois. Só mudam as letras. Use um ou outro, nunca os dois juntos.
 
 - [`patch/MG2-ptbr-beta6.bps`](patch/MG2-ptbr-beta6.bps): versão normal, com maiúsculas e minúsculas.
-- [`patch/MG2-ptbr-beta6-maiusculas.bps`](patch/MG2-ptbr-beta6-maiusculas.bps): versão **com a tipografia da Konami**, só com maiúsculas. As letras com acento são um pouco mais baixas, para caber no espaço de cada letra.
+- [`patch/MG2-ptbr-beta6-konami.bps`](patch/MG2-ptbr-beta6-konami.bps): versão **com a tipografia da Konami**, só com maiúsculas. As letras com acento são um pouco mais baixas, para caber no espaço de cada letra.
 
 ## Como aplicar
 
