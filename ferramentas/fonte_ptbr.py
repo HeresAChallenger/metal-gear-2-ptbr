@@ -89,6 +89,60 @@ def letra(c):
     return bytes(int("0" + l.replace("#", "1").replace(".", "0") + "00", 2) for l in linhas)
 
 
+# Variante só com maiúsculas, no desenho da folha de letras da Konami (7 linhas, 6
+# pontos de largura). As iguais às do jogo são copiadas da ROM; aqui ficam as outras.
+# Acento nas linhas 0 e 1, linha 2 vazia, letra nas linhas 3 a 7.
+CAPITAL = {
+    "A": "..##.. .#..#. #....# ###### #....#", "E": "###### #..... #####. #..... ######",
+    "I": "..###. ...#.. ...#.. ...#.. ..###.", "O": ".####. #....# #....# #....# .####.",
+    "U": "#....# #....# #....# #....# .####.",
+}
+CAPITAL_ACENTO = {
+    "agudo": "...##. ..#...", "grave": ".##... ...#..", "circ": "..##.. .#..#.", "til": ".##.#. #.##..",
+}
+# Desenhos da folha de letras que são diferentes dos do jogo.
+CAPITAL_FOLHA = {
+    "1": "..#... .##... ..#... ..#... ..#... ..#... .###..",
+    "P": "#####. #....# #....# #####. #..... #..... #.....",
+    "Q": ".####.. #....#. #....#. #....#. #..#.#. #...##. .####.#",
+    "R": "#####. #....# #....# #####. #..#.. #...#. #....#",
+    "V": "#....# #....# #....# #....# .#..#. .#..#. ..##..",
+    "W": "#....# #....# #....# #.##.# #.##.# #.##.# .#..#.",
+}
+CAPITAL_SINAIS = {
+    "Ç": ".####. #....# #..... #..... #....# .####. ...#.. ..##..",
+    ".": "...... ...... ...... ...... ...... ...... ##.... ##....",
+    ",": "...... ...... ...... ...... ...... ##.... .#.... #.....",
+    ":": "...... ...... ...... ..#... ...... ...... ..#... ......",
+    ";": "...... ...... ...... ..#... ...... .##... ..#... .#....",
+    "-": "...... ...... ...... ...... .####. ...... ...... ......",
+    "/": "...... .....# ....#. ...#.. ...#.. ..#... .#.... #.....",
+    "(": "...... ....#. ...#.. ..#... ..#... ..#... ...#.. ....#.",
+    ")": "...... .#.... ..#... ...#.. ...#.. ...#.. ..#... .#....",
+    '"': "...... ##.##. ##.##. .#..#. #..#.. ...... ...... ......",
+    "'": "...... ..##.. ..##.. ...#.. ..#... ...... ...... ......",
+    "!": "...... ..#... ..#... ..#... ..#... ..#... ...... ..#...",
+    "?": "...... .####. #....# .....# ...##. ..#... ...... ..#...",
+}
+
+
+def letra_maiuscula(c, do_jogo):
+    """Os 8 bytes de c na variante; do_jogo(letra) dá o desenho original de uma maiúscula."""
+    c = c.upper() if c not in "ºª" else c
+    if c in COMPOSTAS:
+        base, ac = COMPOSTAS[c]
+        linhas = CAPITAL_ACENTO[ac].split() + ["......"] + CAPITAL[base].split()
+    elif c in CAPITAL_SINAIS:
+        linhas = CAPITAL_SINAIS[c].split()
+    elif c in CAPITAL_FOLHA:
+        linhas = ["......"] + CAPITAL_FOLHA[c].split()
+    elif "A" <= c <= "Z":
+        return do_jogo(c)
+    else:
+        return letra(c)
+    return bytes(int(("0" + l.replace("#", "1").replace(".", "0")).ljust(8, "0"), 2) for l in linhas)
+
+
 if __name__ == "__main__":
     pasta = sys.argv[1]
     dados = b"".join(letra(c) for c in ORDEM)

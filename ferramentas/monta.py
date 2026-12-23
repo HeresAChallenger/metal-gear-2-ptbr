@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Monta o Metal Gear 2 em português a partir da ROM japonesa original.
 
-Uso: monta.py ROM_JP textos.txt letreiros.txt SAIDA.rom [--teste]
+Uso: monta.py ROM_JP textos.txt letreiros.txt SAIDA.rom [--teste] [--maiusculas]
 
 - Os kana da fonte (bancos 46-47) dão lugar às letras de fonte_ptbr.py.
 - A ROM continua com 512 KB. As mensagens vão comprimidas (pares de códigos, até
@@ -14,6 +14,7 @@ Uso: monta.py ROM_JP textos.txt letreiros.txt SAIDA.rom [--teste]
 - letreiros.txt: "51:B2C4<TAB>texto", com / para mudar de linha.
 - prologo.txt: as telas de história antes do título.
 --teste: mensagem sem tradução mostra o seu endereço, em vez de dar erro.
+--maiusculas: variante só com maiúsculas, nas letras da folha da Konami.
 """
 import hashlib
 import json
@@ -25,7 +26,7 @@ from collections import Counter
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
-from fonte_ptbr import ORDEM, letra  # noqa: E402
+from fonte_ptbr import CAPITAL_FOLHA, ORDEM, letra, letra_maiuscula  # noqa: E402
 
 SHA_JP = "43b7fab533abeb87313919ec1fc7bc732d7b0ebfacede1e4f89d8295160384f2"
 BANCO = 0x2000
@@ -167,9 +168,17 @@ def mensagem(texto, m):
     return bytes(out)
 
 
-def fonte(rom):
+def fonte(rom, maiusculas=False):
+    if maiusculas:
+        def desenho(c):
+            return letra_maiuscula(c, lambda m: rom.le_par(46, end_letra(COD[m]), 8))
+    else:
+        desenho = letra
     for c in ORDEM:
-        poe_letra(rom, COD[c], letra(c))
+        poe_letra(rom, COD[c], desenho(c))
+    if maiusculas:  # só agora: as minúsculas p, q, r... também saem da folha
+        for c in "!?" + "".join(CAPITAL_FOLHA):
+            poe_letra(rom, COD[c], desenho(c))
     for cod, g in MARCAS.items():
         poe_letra(rom, cod, g)
 
@@ -516,11 +525,11 @@ def iguala_crc(d, alvo):
     assert zlib.crc32(d) == alvo
 
 
-def monta(jp, textos, letreiros, teste=False):
+def monta(jp, textos, letreiros, teste=False, maiusculas=False):
     if hashlib.sha256(jp).hexdigest() != SHA_JP:
         raise SystemExit("esta não é a ROM japonesa original esperada")
     rom = Rom(jp)
-    fonte(rom)
+    fonte(rom, maiusculas)
     motor(rom)
     fixos(rom)
     energia(rom)
@@ -623,10 +632,10 @@ def monta(jp, textos, letreiros, teste=False):
 
 
 if __name__ == "__main__":
-    args = [a for a in sys.argv[1:] if a != "--teste"]
+    args = [a for a in sys.argv[1:] if a not in ("--teste", "--maiusculas")]
     if len(args) != 4:
         raise SystemExit(__doc__)
     saida, falta, fim = monta(open(args[0], "rb").read(), le_textos(args[1]), le_textos(args[2]),
-                              "--teste" in sys.argv)
+                              "--teste" in sys.argv, "--maiusculas" in sys.argv)
     open(args[3], "wb").write(saida)
     print("gravado %s, %d mensagens sem tradução, textos de %d bytes em %d, sobram %d" % (args[3], len(falta), *fim))

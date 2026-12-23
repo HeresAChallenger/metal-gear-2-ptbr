@@ -21,6 +21,8 @@ A base destas notas é o estudo [antxiko/MetalGear2-disassembly](https://github.
 
 - Letras de 8 x 8 no banco 46: 97E2 (códigos `00` a `75`), 9B92 (`80` a `D3`) e 9E32 (`E0` a `ED`).
 - As letras de `fonte_ptbr.py` ocupam o lugar dos kana.
+- Com `--maiusculas`, os textos e os códigos são os mesmos e só muda o desenho: o código de "a" mostra um "A". Mudam os bancos 46 (fonte), 60 (cópia do prólogo) e 63 (acerto do CRC32).
+- Nessa variante, as letras acentuadas têm 5 linhas, mais 2 de acento e 1 de vão. 1, P, Q, R, V e W têm desenho próprio, e as outras maiúsculas são copiadas da ROM.
 
 ## Marcador, alerta e abertura
 

@@ -28,4 +28,6 @@ python3 monta.py original.rom textos.txt letreiros.txt saida.rom
 python3 bps.py cria original.rom saida.rom novo.bps
 ```
 
+Para a variante só com maiúsculas, acrescente `--maiusculas` ao fim da linha do `monta.py`.
+
 O `monta.py` para com uma mensagem se um texto usar letra que não existe na fonte ou não couber no lugar. Os detalhes estão em [docs/notas-tecnicas.md](docs/notas-tecnicas.md).

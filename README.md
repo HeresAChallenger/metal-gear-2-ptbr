@@ -14,12 +14,20 @@ Um arquivo da ROM japonesa original (RC-767), feito a partir do seu próprio car
 |---|---|---|
 | ROM japonesa original | 524.288 bytes | `43b7fab533abeb87313919ec1fc7bc732d7b0ebfacede1e4f89d8295160384f2` |
 | ROM em português (beta 6) | 524.288 bytes | `c3ef541728c6777f226b569966801b87c4694a908eeb203927d706d2adc28564` |
+| ROM em português (beta 6, maiúsculas) | 524.288 bytes | `ab71665f3b6e080a7314756d6a511115b9d06542444c77d6d6afec0dd47de552` |
 
 Aplique o patch sempre na ROM japonesa original, nunca numa ROM já traduzida, nem na de uma beta anterior.
 
+## Qual patch escolher
+
+A tradução é a mesma nos dois. Só mudam as letras. Use um ou outro, nunca os dois juntos.
+
+- [`patch/MG2-ptbr-beta6.bps`](patch/MG2-ptbr-beta6.bps): versão normal, com maiúsculas e minúsculas.
+- [`patch/MG2-ptbr-beta6-maiusculas.bps`](patch/MG2-ptbr-beta6-maiusculas.bps): variante só com maiúsculas, na tipografia dos jogos da Konami. As letras com acento são um pouco mais baixas, para caber no espaço de cada letra.
+
 ## Como aplicar
 
-1. Baixe [`patch/MG2-ptbr-beta6.bps`](patch/MG2-ptbr-beta6.bps).
+1. Baixe um dos dois patches acima.
 2. Abra o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) no navegador ou o Floating IPS (Flips) no computador. O Lunar IPS não abre arquivos BPS.
 3. Escolha a ROM japonesa original e o patch, e salve o resultado com outro nome.
 
@@ -29,13 +37,15 @@ Se o programa avisar que a ROM não confere, compare o SHA-256 dela com o da tab
 
 **openMSX e blueMSX:** abra a ROM nova como cartucho e escolha o mapper **Konami SCC**.
 
-**MiSTer FPGA (core MSX):** copie a ROM nova para a pasta de jogos do core e carregue-a no mesmo slot e com as mesmas opções da original. É preciso ter o módulo SDRAM. A beta 6 foi testada no MiSTer e funciona.
+**MiSTer FPGA (core MSX):** copie a ROM nova para a pasta de jogos do core e carregue-a no mesmo slot e com as mesmas opções da original. É preciso ter o módulo SDRAM. A versão normal da beta 6 foi testada no MiSTer e funciona. A variante em maiúsculas ainda não foi testada nele.
 
 **MSX real, com cartucho flash:** ainda não testado. Desde a beta 4 a ROM traduzida tem 512 KB, como a original, que é o limite do mapper Konami SCC. O cartucho precisa aceitar esse mapper e ter o chip SCC ou compatível para a música sair completa. Se você testar, conte como foi.
 
 O CRC32 da ROM em português é igual ao da original (`18B1F34B`). Isso é proposital, porque o MiSTer usa esse número para reconhecer o jogo. O tamanho também é igual. Para distinguir as duas, use o SHA-256.
 
 ## O que já foi conferido
+
+A tabela vale para a versão normal. Na variante em maiúsculas, foram vistos no emulador o prólogo, a primeira chamada de rádio e o final.
 
 | Parte | Situação |
 |---|---|
